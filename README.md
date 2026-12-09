@@ -4,7 +4,7 @@ Code, results and reproducibility material for the article
 
 > Md. Badiuzzaman Biplob and Atiqur Rahman. *How Far Can Prompt-Level Detection Secure Multi-Agent LLM Systems? An OWASP-Aligned Corpus, Zero-Trust Gating, and Cross-Source Evaluation.* (under review, 2026)
 
-Data (corpus, splits, taxonomy mapping): Zenodo, DOI **[add DOI here]**
+Data (corpus, splits, taxonomy mapping): Zenodo, DOI [10.5281/zenodo.24990591](https://doi.org/10.5281/zenodo.24990591)
 
 ## What is here
 
