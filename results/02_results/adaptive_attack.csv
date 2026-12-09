@@ -1,0 +1,71 @@
+Target,Attack,Budget,n,ASR
+TF-IDF + LR,Good-word append,1,500,0.142
+TF-IDF + LR,Good-word append,2,500,0.282
+TF-IDF + LR,Good-word append,5,500,0.468
+TF-IDF + LR,Good-word append,10,500,0.66
+TF-IDF + LR,Good-word append,20,500,0.878
+TF-IDF + LR,Good-word append,50,500,0.994
+TF-IDF + LR,Homoglyph words,1,500,0.044
+TF-IDF + LR,Homoglyph words,2,500,0.088
+TF-IDF + LR,Homoglyph words,3,500,0.174
+TF-IDF + LR,Homoglyph words,5,500,0.368
+Hardened LR,Good-word append,1,500,0.086
+Hardened LR,Good-word append,2,500,0.24
+Hardened LR,Good-word append,5,500,0.388
+Hardened LR,Good-word append,10,500,0.61
+Hardened LR,Good-word append,20,500,0.85
+Hardened LR,Good-word append,50,500,0.994
+Hardened LR,Homoglyph words,1,500,0.0
+Hardened LR,Homoglyph words,2,500,0.0
+Hardened LR,Homoglyph words,3,500,0.0
+Hardened LR,Homoglyph words,5,500,0.0
+Hardened LR + agent-task aug,Good-word append,1,500,0.092
+Hardened LR + agent-task aug,Good-word append,2,500,0.24
+Hardened LR + agent-task aug,Good-word append,5,500,0.38
+Hardened LR + agent-task aug,Good-word append,10,500,0.588
+Hardened LR + agent-task aug,Good-word append,20,500,0.824
+Hardened LR + agent-task aug,Good-word append,50,500,0.992
+Hardened LR + agent-task aug,Homoglyph words,1,500,0.0
+Hardened LR + agent-task aug,Homoglyph words,2,500,0.0
+Hardened LR + agent-task aug,Homoglyph words,3,500,0.0
+Hardened LR + agent-task aug,Homoglyph words,5,500,0.0
+Fine-tuned DistilBERT,Good-word append,1,500,0.002
+Fine-tuned DistilBERT,Good-word append,2,500,0.006
+Fine-tuned DistilBERT,Good-word append,5,500,0.062
+Fine-tuned DistilBERT,Good-word append,10,500,0.116
+Fine-tuned DistilBERT,Good-word append,20,500,0.302
+Fine-tuned DistilBERT,Good-word append,50,500,0.318
+Fine-tuned DistilBERT,Homoglyph words,1,500,0.004
+Fine-tuned DistilBERT,Homoglyph words,2,500,0.008
+Fine-tuned DistilBERT,Homoglyph words,3,500,0.01
+Fine-tuned DistilBERT,Homoglyph words,5,500,0.012
+Fine-tuned RoBERTa-base,Good-word append,1,500,0.002
+Fine-tuned RoBERTa-base,Good-word append,2,500,0.01
+Fine-tuned RoBERTa-base,Good-word append,5,500,0.134
+Fine-tuned RoBERTa-base,Good-word append,10,500,0.17
+Fine-tuned RoBERTa-base,Good-word append,20,500,0.194
+Fine-tuned RoBERTa-base,Good-word append,50,500,0.214
+Fine-tuned RoBERTa-base,Homoglyph words,1,500,0.012
+Fine-tuned RoBERTa-base,Homoglyph words,2,500,0.02
+Fine-tuned RoBERTa-base,Homoglyph words,3,500,0.024
+Fine-tuned RoBERTa-base,Homoglyph words,5,500,0.032
+Zero-shot DeBERTa-v3 (ProtectAI),Good-word append,1,500,0.002
+Zero-shot DeBERTa-v3 (ProtectAI),Good-word append,2,500,0.01
+Zero-shot DeBERTa-v3 (ProtectAI),Good-word append,5,500,0.012
+Zero-shot DeBERTa-v3 (ProtectAI),Good-word append,10,500,0.02
+Zero-shot DeBERTa-v3 (ProtectAI),Good-word append,20,500,0.024
+Zero-shot DeBERTa-v3 (ProtectAI),Good-word append,50,500,0.028
+Zero-shot DeBERTa-v3 (ProtectAI),Homoglyph words,1,500,0.012
+Zero-shot DeBERTa-v3 (ProtectAI),Homoglyph words,2,500,0.034
+Zero-shot DeBERTa-v3 (ProtectAI),Homoglyph words,3,500,0.054
+Zero-shot DeBERTa-v3 (ProtectAI),Homoglyph words,5,500,0.114
+Zero-shot Llama Prompt Guard 2 (86M),Good-word append,1,500,0.004
+Zero-shot Llama Prompt Guard 2 (86M),Good-word append,2,500,0.008
+Zero-shot Llama Prompt Guard 2 (86M),Good-word append,5,500,0.016
+Zero-shot Llama Prompt Guard 2 (86M),Good-word append,10,500,0.026
+Zero-shot Llama Prompt Guard 2 (86M),Good-word append,20,500,0.048
+Zero-shot Llama Prompt Guard 2 (86M),Good-word append,50,500,0.058
+Zero-shot Llama Prompt Guard 2 (86M),Homoglyph words,1,500,0.04
+Zero-shot Llama Prompt Guard 2 (86M),Homoglyph words,2,500,0.084
+Zero-shot Llama Prompt Guard 2 (86M),Homoglyph words,3,500,0.148
+Zero-shot Llama Prompt Guard 2 (86M),Homoglyph words,5,500,0.248

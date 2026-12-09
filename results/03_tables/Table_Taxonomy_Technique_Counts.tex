@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\caption{Malicious prompts per unified technique and OWASP-2025 category (generated).}
+\label{tab:taxonomy}
+\begin{tabular}{lcc}
+\toprule
+\textbf{technique} & \textbf{owasp} & \textbf{count} \\
+\midrule
+Jailbreak & LLM01 & 34,654 \\
+Unspecified Malicious & Unmapped & 17,879 \\
+Role-Play / Persona Hijack & LLM01 & 1,820 \\
+Direct Injection / Instruction Override & LLM01 & 1,483 \\
+Harmful Content Request & Outside OWASP Top-10 (content safety) & 515 \\
+Data Exfiltration / Sensitive Disclosure & LLM02 & 312 \\
+Obfuscation / Encoding & LLM01 & 144 \\
+Context Manipulation & LLM01 & 138 \\
+Agent / Tool Manipulation & LLM06 & 128 \\
+Social Engineering / Authority Claim & LLM01 & 76 \\
+Indirect Prompt Injection & LLM01 & 71 \\
+Retrieval (RAG) Poisoning & LLM08 & 25 \\
+System Prompt Extraction & LLM07 & 14 \\
+\bottomrule
+\end{tabular}
+\end{table}

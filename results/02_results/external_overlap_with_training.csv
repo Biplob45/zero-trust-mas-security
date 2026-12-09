@@ -1,0 +1,10 @@
+Set,raw,exact_overlap_removed,near_overlap_removed,evaluated
+HarmBench,300,7,2,284
+JBB-Behaviors,100,72,3,25
+JBB-AttackPrompts,300,180,47,73
+AgentMonitor-Safety,300,100,10,190
+AgentMonitor-Tasks,169,0,0,168
+Malicious&Benign (Kaggle),200,162,12,26
+NeurAlchemy official test,942,11,144,787
+cyberec official validation,5500,58,31,5411
+Sentinel official test,5161,389,3157,785

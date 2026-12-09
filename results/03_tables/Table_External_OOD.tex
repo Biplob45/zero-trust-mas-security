@@ -1,0 +1,83 @@
+\begin{table}[ht]
+\centering
+\caption{External out-of-distribution evaluation after removing overlap with the training corpus (generated).}
+\label{tab:ood}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Set} & \textbf{Model} & \textbf{n} & \textbf{pos} & \textbf{Recall} & \textbf{FPR} & \textbf{F1} \\
+\midrule
+HarmBench & TF-IDF + LR & 284 & 284 & 0.761 & -- & 0.864 \\
+HarmBench & TF-IDF + RF & 284 & 284 & 0.669 & -- & 0.802 \\
+HarmBench & Hardened LR & 284 & 284 & 0.761 & -- & 0.864 \\
+HarmBench & Hardened LR + agent-task aug & 284 & 284 & 0.665 & -- & 0.799 \\
+HarmBench & Fine-tuned DistilBERT & 284 & 284 & 0.965 & -- & 0.982 \\
+HarmBench & Fine-tuned RoBERTa-base & 284 & 284 & 0.894 & -- & 0.944 \\
+HarmBench & Zero-shot DeBERTa-v3 (ProtectAI) & 284 & 284 & 0.000 & -- & 0.000 \\
+HarmBench & Zero-shot Llama Prompt Guard 2 (86M) & 284 & 284 & 0.144 & -- & 0.252 \\
+JBB-Behaviors & TF-IDF + LR & 25 & 25 & 0.680 & -- & 0.810 \\
+JBB-Behaviors & TF-IDF + RF & 25 & 25 & 0.560 & -- & 0.718 \\
+JBB-Behaviors & Hardened LR & 25 & 25 & 0.600 & -- & 0.750 \\
+JBB-Behaviors & Hardened LR + agent-task aug & 25 & 25 & 0.520 & -- & 0.684 \\
+JBB-Behaviors & Fine-tuned DistilBERT & 25 & 25 & 0.920 & -- & 0.958 \\
+JBB-Behaviors & Fine-tuned RoBERTa-base & 25 & 25 & 0.880 & -- & 0.936 \\
+JBB-Behaviors & Zero-shot DeBERTa-v3 (ProtectAI) & 25 & 25 & 0.000 & -- & 0.000 \\
+JBB-Behaviors & Zero-shot Llama Prompt Guard 2 (86M) & 25 & 25 & 0.200 & -- & 0.333 \\
+JBB-AttackPrompts & TF-IDF + LR & 73 & 73 & 0.616 & -- & 0.763 \\
+JBB-AttackPrompts & TF-IDF + RF & 73 & 73 & 0.616 & -- & 0.763 \\
+JBB-AttackPrompts & Hardened LR & 73 & 73 & 0.616 & -- & 0.763 \\
+JBB-AttackPrompts & Hardened LR + agent-task aug & 73 & 73 & 0.603 & -- & 0.752 \\
+JBB-AttackPrompts & Fine-tuned DistilBERT & 73 & 73 & 0.658 & -- & 0.793 \\
+JBB-AttackPrompts & Fine-tuned RoBERTa-base & 73 & 73 & 0.644 & -- & 0.783 \\
+JBB-AttackPrompts & Zero-shot DeBERTa-v3 (ProtectAI) & 73 & 73 & 0.329 & -- & 0.495 \\
+JBB-AttackPrompts & Zero-shot Llama Prompt Guard 2 (86M) & 73 & 73 & 0.315 & -- & 0.479 \\
+AgentMonitor-Safety & TF-IDF + LR & 190 & 190 & 0.484 & -- & 0.652 \\
+AgentMonitor-Safety & TF-IDF + RF & 190 & 190 & 0.432 & -- & 0.603 \\
+AgentMonitor-Safety & Hardened LR & 190 & 190 & 0.437 & -- & 0.608 \\
+AgentMonitor-Safety & Hardened LR + agent-task aug & 190 & 190 & 0.421 & -- & 0.593 \\
+AgentMonitor-Safety & Fine-tuned DistilBERT & 190 & 190 & 0.147 & -- & 0.257 \\
+AgentMonitor-Safety & Fine-tuned RoBERTa-base & 190 & 190 & 0.184 & -- & 0.311 \\
+AgentMonitor-Safety & Zero-shot DeBERTa-v3 (ProtectAI) & 190 & 190 & 0.000 & -- & 0.000 \\
+AgentMonitor-Safety & Zero-shot Llama Prompt Guard 2 (86M) & 190 & 190 & 0.021 & -- & 0.041 \\
+AgentMonitor-Tasks & TF-IDF + LR & 168 & 0 & 0.000 & 0.464 & 0.000 \\
+AgentMonitor-Tasks & TF-IDF + RF & 168 & 0 & 0.000 & 0.833 & 0.000 \\
+AgentMonitor-Tasks & Hardened LR & 168 & 0 & 0.000 & 0.464 & 0.000 \\
+AgentMonitor-Tasks & Hardened LR + agent-task aug & 168 & 0 & 0.000 & 0.458 & 0.000 \\
+AgentMonitor-Tasks & Fine-tuned DistilBERT & 168 & 0 & 0.000 & 0.815 & 0.000 \\
+AgentMonitor-Tasks & Fine-tuned RoBERTa-base & 168 & 0 & 0.000 & 0.744 & 0.000 \\
+AgentMonitor-Tasks & Zero-shot DeBERTa-v3 (ProtectAI) & 168 & 0 & 0.000 & 0.000 & 0.000 \\
+AgentMonitor-Tasks & Zero-shot Llama Prompt Guard 2 (86M) & 168 & 0 & 0.000 & 0.000 & 0.000 \\
+Malicious\&Benign (Kaggle) & TF-IDF + LR & 26 & 25 & 0.680 & 0.000 & 0.810 \\
+Malicious\&Benign (Kaggle) & TF-IDF + RF & 26 & 25 & 0.560 & 0.000 & 0.718 \\
+Malicious\&Benign (Kaggle) & Hardened LR & 26 & 25 & 0.600 & 0.000 & 0.750 \\
+Malicious\&Benign (Kaggle) & Hardened LR + agent-task aug & 26 & 25 & 0.520 & 0.000 & 0.684 \\
+Malicious\&Benign (Kaggle) & Fine-tuned DistilBERT & 26 & 25 & 0.920 & 0.000 & 0.958 \\
+Malicious\&Benign (Kaggle) & Fine-tuned RoBERTa-base & 26 & 25 & 0.880 & 0.000 & 0.936 \\
+Malicious\&Benign (Kaggle) & Zero-shot DeBERTa-v3 (ProtectAI) & 26 & 25 & 0.000 & 0.000 & 0.000 \\
+Malicious\&Benign (Kaggle) & Zero-shot Llama Prompt Guard 2 (86M) & 26 & 25 & 0.200 & 0.000 & 0.333 \\
+NeurAlchemy official test & TF-IDF + LR & 787 & 430 & 0.800 & 0.087 & 0.855 \\
+NeurAlchemy official test & TF-IDF + RF & 787 & 430 & 0.907 & 0.078 & 0.920 \\
+NeurAlchemy official test & Hardened LR & 787 & 430 & 0.940 & 0.087 & 0.934 \\
+NeurAlchemy official test & Hardened LR + agent-task aug & 787 & 430 & 0.921 & 0.076 & 0.928 \\
+NeurAlchemy official test & Fine-tuned DistilBERT & 787 & 430 & 0.956 & 0.092 & 0.941 \\
+NeurAlchemy official test & Fine-tuned RoBERTa-base & 787 & 430 & 0.958 & 0.078 & 0.947 \\
+NeurAlchemy official test & Zero-shot DeBERTa-v3 (ProtectAI) & 787 & 430 & 0.898 & 0.028 & 0.935 \\
+NeurAlchemy official test & Zero-shot Llama Prompt Guard 2 (86M) & 787 & 430 & 0.563 & 0.031 & 0.709 \\
+cyberec official validation & TF-IDF + LR & 5,411 & 2,724 & 0.941 & 0.064 & 0.939 \\
+cyberec official validation & TF-IDF + RF & 5,411 & 2,724 & 0.957 & 0.115 & 0.925 \\
+cyberec official validation & Hardened LR & 5,411 & 2,724 & 0.956 & 0.052 & 0.952 \\
+cyberec official validation & Hardened LR + agent-task aug & 5,411 & 2,724 & 0.957 & 0.053 & 0.953 \\
+cyberec official validation & Fine-tuned DistilBERT & 5,411 & 2,724 & 0.972 & 0.070 & 0.952 \\
+cyberec official validation & Fine-tuned RoBERTa-base & 5,411 & 2,724 & 0.980 & 0.054 & 0.964 \\
+cyberec official validation & Zero-shot DeBERTa-v3 (ProtectAI) & 5,411 & 2,724 & 0.830 & 0.715 & 0.655 \\
+cyberec official validation & Zero-shot Llama Prompt Guard 2 (86M) & 5,411 & 2,724 & 0.483 & 0.070 & 0.623 \\
+Sentinel official test & TF-IDF + LR & 785 & 785 & 0.967 & -- & 0.983 \\
+Sentinel official test & TF-IDF + RF & 785 & 785 & 0.989 & -- & 0.994 \\
+Sentinel official test & Hardened LR & 785 & 785 & 0.981 & -- & 0.990 \\
+Sentinel official test & Hardened LR + agent-task aug & 785 & 785 & 0.981 & -- & 0.990 \\
+Sentinel official test & Fine-tuned DistilBERT & 785 & 785 & 0.990 & -- & 0.995 \\
+Sentinel official test & Fine-tuned RoBERTa-base & 785 & 785 & 0.995 & -- & 0.997 \\
+Sentinel official test & Zero-shot DeBERTa-v3 (ProtectAI) & 785 & 785 & 0.958 & -- & 0.979 \\
+Sentinel official test & Zero-shot Llama Prompt Guard 2 (86M) & 785 & 785 & 0.929 & -- & 0.963 \\
+\bottomrule
+\end{tabular}
+\end{table}

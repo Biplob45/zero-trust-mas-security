@@ -1,0 +1,107 @@
+{
+  "seed": 42,
+  "dedup_tfidf_ngram": [
+    1,
+    2
+  ],
+  "dedup_tfidf_max_features": 5000,
+  "dedup_cosine_threshold": 0.95,
+  "dedup_chunk": 256,
+  "test_size": 0.2,
+  "tfidf_ngram": [
+    1,
+    2
+  ],
+  "tfidf_max_features": 10000,
+  "lr_C": 1.0,
+  "lr_max_iter": 2000,
+  "class_weight": "balanced",
+  "rf_n_estimators": 100,
+  "bootstrap_B": 1000,
+  "cv_folds": 10,
+  "cv_max_rows": 20000,
+  "tost_margin": 0.02,
+  "alpha": 0.05,
+  "run_transformers": true,
+  "distilbert_model": "distilbert-base-uncased",
+  "distilbert_train_max": 20000,
+  "distilbert_epochs": 2,
+  "distilbert_lr": 2e-05,
+  "distilbert_bs": 32,
+  "max_len": 128,
+  "roberta_ft_model": "roberta-base",
+  "roberta_ft_epochs": 2,
+  "roberta_ft_lr": 2e-05,
+  "roberta_ft_bs": 32,
+  "run_deberta_ft": false,
+  "deberta_ft_model": "microsoft/deberta-v3-base",
+  "deberta_ft_epochs": 2,
+  "deberta_ft_lr": 2e-05,
+  "deberta_ft_bs": 16,
+  "deberta_ft_fp16": false,
+  "deberta_ft_attempts": [
+    {
+      "attn_impl": "eager"
+    },
+    {
+      "attn_impl": "eager",
+      "lr": 1e-05,
+      "max_grad_norm": 0.5
+    },
+    {
+      "lr": 1e-05,
+      "max_grad_norm": 0.5
+    }
+  ],
+  "deberta_zero_shot_model": "protectai/deberta-v3-base-prompt-injection-v2",
+  "char_ngram": [
+    3,
+    5
+  ],
+  "char_max_features": 50000,
+  "multiseed_seeds": [
+    42,
+    13,
+    2024
+  ],
+  "multiseed_transformers": true,
+  "time_budget_hours": 8.0,
+  "loso_hardened": true,
+  "op_fpr_targets": [
+    0.01,
+    0.05
+  ],
+  "attack_pool": 1000,
+  "attack_max_per_model": 500,
+  "attack_goodword_budgets": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+  ],
+  "attack_homoglyph_budgets": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "annotation_per_technique": 25,
+  "dolly_aug_max": 5000,
+  "download_dolly": true,
+  "zero_shot_models": [
+    [
+      "protectai/deberta-v3-base-prompt-injection-v2",
+      "Zero-shot DeBERTa-v3 (ProtectAI)"
+    ],
+    [
+      "meta-llama/Llama-Prompt-Guard-2-86M",
+      "Zero-shot Llama Prompt Guard 2 (86M)"
+    ]
+  ],
+  "latency_warmup": 50,
+  "latency_reps": 1000,
+  "latency_reps_transformer": 200,
+  "sim_n_messages": 3000
+}

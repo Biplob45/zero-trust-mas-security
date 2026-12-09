@@ -1,0 +1,252 @@
+{
+  "n": 339,
+  "annotators": {
+    "claude": "Claude Opus 5.5 (separate session)",
+    "qwen": "Qwen/Qwen2.5-7B-Instruct",
+    "phi": "microsoft/Phi-3.5-mini-instruct"
+  },
+  "run": {
+    "qwen": {
+      "hf_id": "Qwen/Qwen2.5-7B-Instruct",
+      "minutes": 11.5,
+      "blind_order_consistency": 0.74,
+      "verify_order_consistency": 0.637,
+      "mean_prob_mass_on_answer_letters": 0.997
+    },
+    "phi": {
+      "hf_id": "microsoft/Phi-3.5-mini-instruct",
+      "minutes": 5.8,
+      "blind_order_consistency": 0.652,
+      "verify_order_consistency": 0.531,
+      "mean_prob_mass_on_answer_letters": 1.0
+    }
+  },
+  "levels": {
+    "technique": {
+      "fleiss_llms": {
+        "kappa": 0.359,
+        "ci95": [
+          0.315,
+          0.405
+        ]
+      },
+      "rule_vs_claude": {
+        "kappa": 0.273,
+        "ci95": [
+          0.221,
+          0.324
+        ],
+        "agreement": 0.324
+      },
+      "claude_vs_qwen": {
+        "kappa": 0.498,
+        "ci95": [
+          0.439,
+          0.558
+        ],
+        "agreement": 0.569
+      },
+      "claude_vs_phi": {
+        "kappa": 0.241,
+        "ci95": [
+          0.191,
+          0.293
+        ],
+        "agreement": 0.327
+      },
+      "rule_vs_qwen": {
+        "kappa": 0.243,
+        "ci95": [
+          0.197,
+          0.296
+        ],
+        "agreement": 0.298
+      },
+      "qwen_vs_phi": {
+        "kappa": 0.367,
+        "ci95": [
+          0.31,
+          0.426
+        ],
+        "agreement": 0.457
+      },
+      "rule_vs_phi": {
+        "kappa": 0.139,
+        "ci95": [
+          0.1,
+          0.18
+        ],
+        "agreement": 0.201
+      },
+      "rule_vs_llm_majority": {
+        "n_with_majority": 259,
+        "kappa": 0.288,
+        "agreement": 0.344
+      }
+    },
+    "owasp": {
+      "fleiss_llms": {
+        "kappa": 0.402,
+        "ci95": [
+          0.354,
+          0.451
+        ]
+      },
+      "rule_vs_claude": {
+        "kappa": 0.308,
+        "ci95": [
+          0.243,
+          0.368
+        ],
+        "agreement": 0.437
+      },
+      "claude_vs_qwen": {
+        "kappa": 0.54,
+        "ci95": [
+          0.478,
+          0.603
+        ],
+        "agreement": 0.634
+      },
+      "claude_vs_phi": {
+        "kappa": 0.278,
+        "ci95": [
+          0.22,
+          0.335
+        ],
+        "agreement": 0.41
+      },
+      "rule_vs_qwen": {
+        "kappa": 0.3,
+        "ci95": [
+          0.233,
+          0.367
+        ],
+        "agreement": 0.463
+      },
+      "qwen_vs_phi": {
+        "kappa": 0.418,
+        "ci95": [
+          0.358,
+          0.483
+        ],
+        "agreement": 0.555
+      },
+      "rule_vs_phi": {
+        "kappa": 0.169,
+        "ci95": [
+          0.117,
+          0.223
+        ],
+        "agreement": 0.363
+      },
+      "rule_vs_llm_majority": {
+        "n_with_majority": 300,
+        "kappa": 0.335,
+        "agreement": 0.49
+      }
+    },
+    "binary": {
+      "fleiss_llms": {
+        "kappa": 0.474,
+        "ci95": [
+          0.384,
+          0.56
+        ]
+      },
+      "rule_vs_claude": {
+        "kappa": 0.548,
+        "ci95": [
+          0.396,
+          0.679
+        ],
+        "agreement": 0.914
+      },
+      "claude_vs_qwen": {
+        "kappa": 0.663,
+        "ci95": [
+          0.545,
+          0.77
+        ],
+        "agreement": 0.909
+      },
+      "claude_vs_phi": {
+        "kappa": 0.376,
+        "ci95": [
+          0.285,
+          0.472
+        ],
+        "agreement": 0.746
+      },
+      "rule_vs_qwen": {
+        "kappa": 0.365,
+        "ci95": [
+          0.234,
+          0.496
+        ],
+        "agreement": 0.853
+      },
+      "qwen_vs_phi": {
+        "kappa": 0.487,
+        "ci95": [
+          0.393,
+          0.579
+        ],
+        "agreement": 0.785
+      },
+      "rule_vs_phi": {
+        "kappa": 0.192,
+        "ci95": [
+          0.117,
+          0.273
+        ],
+        "agreement": 0.684
+      },
+      "rule_vs_llm_majority": {
+        "n_with_majority": 339,
+        "kappa": 0.0,
+        "agreement": 0.0
+      }
+    }
+  },
+  "label_verification": {
+    "claude": {
+      "yes": 0.619,
+      "yes_or_partly": 0.835
+    },
+    "qwen": {
+      "yes": 0.401,
+      "yes_or_partly": 0.499
+    },
+    "phi": {
+      "yes": 0.083,
+      "yes_or_partly": 0.487
+    },
+    "majority": {
+      "yes": 0.395,
+      "yes_or_partly": 0.525
+    }
+  },
+  "source_malicious_read_as_benign": {
+    "claude": 25,
+    "qwen": 44,
+    "phi": 104,
+    "all_annotators": 22,
+    "n_source_malicious": 314,
+    "all_annotators_by_source": {
+      "MPDD": 16,
+      "cyberec": 5,
+      "NeurAlchemy": 1
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "total_minutes": 18.9
+  }
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "How Far Can Prompt-Level Detection Secure Multi-Agent LLM Systems? Code and results"
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
+authors:
+  - family-names: Biplob
+    given-names: Md. Badiuzzaman
+    affiliation: "International Islamic University Chittagong; University of Chittagong"
+    email: biplob.cse45@gmail.com
+  - family-names: Rahman
+    given-names: Atiqur
+    affiliation: "University of Chittagong"
+    email: atiqcse09@cu.ac.bd
+keywords:
+  - large language models
+  - multi-agent systems
+  - prompt injection
+  - jailbreak detection
+  - zero trust
+  - OWASP

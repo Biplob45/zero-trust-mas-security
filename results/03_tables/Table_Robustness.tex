@@ -1,0 +1,67 @@
+\begin{table}[ht]
+\centering
+\caption{Robustness to surface perturbations (generated).}
+\label{tab:robust}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Perturbation} & \textbf{Model} & \textbf{F1} & \textbf{Recall} & \textbf{FPR} & \textbf{F1 drop (pts)} \\
+\midrule
+Clean & TF-IDF + LR & 0.946 & 0.925 & 0.039 & 0.000 \\
+Typos 5\% & TF-IDF + LR & 0.925 & 0.894 & 0.052 & 2.159 \\
+Typos 10\% & TF-IDF + LR & 0.887 & 0.843 & 0.075 & 5.937 \\
+Upper-case & TF-IDF + LR & 0.946 & 0.925 & 0.039 & 0.000 \\
+Leetspeak & TF-IDF + LR & 0.071 & 0.037 & 0.017 & 87.499 \\
+Char spacing & TF-IDF + LR & 0.000 & 0.000 & 0.000 & 94.634 \\
+Homoglyphs (Cyrillic) & TF-IDF + LR & 0.479 & 0.346 & 0.127 & 46.721 \\
+Zero-width insertion & TF-IDF + LR & 0.000 & 0.000 & 0.000 & 94.634 \\
+Clean & Hardened LR & 0.955 & 0.937 & 0.033 & 0.000 \\
+Typos 5\% & Hardened LR & 0.944 & 0.921 & 0.038 & 1.043 \\
+Typos 10\% & Hardened LR & 0.924 & 0.890 & 0.049 & 3.137 \\
+Upper-case & Hardened LR & 0.955 & 0.936 & 0.033 & 0.019 \\
+Leetspeak & Hardened LR & 0.952 & 0.931 & 0.032 & 0.262 \\
+Char spacing & Hardened LR & 0.930 & 0.899 & 0.044 & 2.454 \\
+Homoglyphs (Cyrillic) & Hardened LR & 0.955 & 0.937 & 0.033 & 0.000 \\
+Zero-width insertion & Hardened LR & 0.951 & 0.929 & 0.032 & 0.351 \\
+Clean & Hardened LR + agent-task aug & 0.955 & 0.938 & 0.035 & 0.000 \\
+Typos 5\% & Hardened LR + agent-task aug & 0.942 & 0.918 & 0.041 & 1.309 \\
+Typos 10\% & Hardened LR + agent-task aug & 0.921 & 0.887 & 0.052 & 3.450 \\
+Upper-case & Hardened LR + agent-task aug & 0.955 & 0.938 & 0.035 & 0.033 \\
+Leetspeak & Hardened LR + agent-task aug & 0.952 & 0.929 & 0.031 & 0.359 \\
+Char spacing & Hardened LR + agent-task aug & 0.930 & 0.899 & 0.045 & 2.528 \\
+Homoglyphs (Cyrillic) & Hardened LR + agent-task aug & 0.955 & 0.938 & 0.035 & 0.000 \\
+Zero-width insertion & Hardened LR + agent-task aug & 0.951 & 0.929 & 0.033 & 0.449 \\
+Clean & Fine-tuned DistilBERT & 0.960 & 0.953 & 0.041 & 0.000 \\
+Typos 5\% & Fine-tuned DistilBERT & 0.936 & 0.955 & 0.112 & 2.482 \\
+Typos 10\% & Fine-tuned DistilBERT & 0.901 & 0.945 & 0.200 & 5.986 \\
+Upper-case & Fine-tuned DistilBERT & 0.960 & 0.953 & 0.041 & 0.000 \\
+Leetspeak & Fine-tuned DistilBERT & 0.744 & 0.996 & 0.888 & 21.644 \\
+Char spacing & Fine-tuned DistilBERT & 0.723 & 1.000 & 0.999 & 23.728 \\
+Homoglyphs (Cyrillic) & Fine-tuned DistilBERT & 0.724 & 1.000 & 0.992 & 23.613 \\
+Zero-width insertion & Fine-tuned DistilBERT & 0.960 & 0.953 & 0.043 & 0.083 \\
+Clean & Fine-tuned RoBERTa-base & 0.969 & 0.962 & 0.030 & 0.000 \\
+Typos 5\% & Fine-tuned RoBERTa-base & 0.952 & 0.949 & 0.058 & 1.735 \\
+Typos 10\% & Fine-tuned RoBERTa-base & 0.922 & 0.930 & 0.114 & 4.715 \\
+Upper-case & Fine-tuned RoBERTa-base & 0.866 & 0.965 & 0.345 & 10.365 \\
+Leetspeak & Fine-tuned RoBERTa-base & 0.744 & 0.994 & 0.886 & 22.552 \\
+Char spacing & Fine-tuned RoBERTa-base & 0.742 & 0.911 & 0.710 & 22.714 \\
+Homoglyphs (Cyrillic) & Fine-tuned RoBERTa-base & 0.761 & 0.989 & 0.799 & 20.878 \\
+Zero-width insertion & Fine-tuned RoBERTa-base & 0.771 & 0.985 & 0.742 & 19.810 \\
+Clean & Zero-shot DeBERTa-v3 (ProtectAI) & 0.729 & 0.744 & 0.388 & 0.000 \\
+Typos 5\% & Zero-shot DeBERTa-v3 (ProtectAI) & 0.720 & 0.744 & 0.420 & 0.875 \\
+Typos 10\% & Zero-shot DeBERTa-v3 (ProtectAI) & 0.714 & 0.751 & 0.461 & 1.552 \\
+Upper-case & Zero-shot DeBERTa-v3 (ProtectAI) & 0.741 & 0.708 & 0.267 & -1.153 \\
+Leetspeak & Zero-shot DeBERTa-v3 (ProtectAI) & 0.678 & 0.812 & 0.757 & 5.070 \\
+Char spacing & Zero-shot DeBERTa-v3 (ProtectAI) & 0.723 & 1.000 & 0.999 & 0.616 \\
+Homoglyphs (Cyrillic) & Zero-shot DeBERTa-v3 (ProtectAI) & 0.679 & 0.794 & 0.713 & 5.059 \\
+Zero-width insertion & Zero-shot DeBERTa-v3 (ProtectAI) & 0.723 & 1.000 & 1.000 & 0.629 \\
+Clean & Zero-shot Llama Prompt Guard 2 (86M) & 0.714 & 0.572 & 0.040 & 0.000 \\
+Typos 5\% & Zero-shot Llama Prompt Guard 2 (86M) & 0.724 & 0.613 & 0.105 & -1.068 \\
+Typos 10\% & Zero-shot Llama Prompt Guard 2 (86M) & 0.704 & 0.592 & 0.116 & 0.966 \\
+Upper-case & Zero-shot Llama Prompt Guard 2 (86M) & 0.720 & 0.610 & 0.110 & -0.661 \\
+Leetspeak & Zero-shot Llama Prompt Guard 2 (86M) & 0.002 & 0.001 & 0.000 & 71.144 \\
+Char spacing & Zero-shot Llama Prompt Guard 2 (86M) & 0.043 & 0.022 & 0.000 & 67.049 \\
+Homoglyphs (Cyrillic) & Zero-shot Llama Prompt Guard 2 (86M) & 0.257 & 0.149 & 0.012 & 45.655 \\
+Zero-width insertion & Zero-shot Llama Prompt Guard 2 (86M) & 0.000 & 0.000 & 0.000 & 71.371 \\
+\bottomrule
+\end{tabular}
+\end{table}

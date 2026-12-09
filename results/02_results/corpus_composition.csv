@@ -1,0 +1,9 @@
+source,Benign,Malicious
+AdvBench,0,515
+NeurAlchemy,1618,2280
+AgentLeak,50,249
+AI_Evasion,155,222
+MPDD,17840,17817
+cyberec,23593,25226
+PromptInject_27,289,32
+Sentinel,340,10918

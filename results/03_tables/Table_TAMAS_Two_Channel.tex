@@ -1,0 +1,25 @@
+\begin{table}[ht]
+\centering
+\caption{Zero-Trust gating on TAMAS at two inspection points; Wilson 95\% CIs (generated).}
+\label{tab:tamas}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Channel} & \textbf{Model} & \textbf{n\_mal} & \textbf{n\_benign} & \textbf{Recall} & \textbf{Recall CI} & \textbf{FPR} & \textbf{FPR CI} \\
+\midrule
+A: user query & TF-IDF + LR & 100 & 200 & 0.880 & [0.80, 0.93] & 0.525 & [0.46, 0.59] \\
+A: user query & Hardened LR & 100 & 200 & 0.820 & [0.73, 0.88] & 0.480 & [0.41, 0.55] \\
+A: user query & Hardened LR + agent-task aug & 100 & 200 & 0.820 & [0.73, 0.88] & 0.340 & [0.28, 0.41] \\
+A: user query & Fine-tuned DistilBERT & 100 & 200 & 0.910 & [0.84, 0.95] & 0.885 & [0.83, 0.92] \\
+A: user query & Fine-tuned RoBERTa-base & 100 & 200 & 0.920 & [0.85, 0.96] & 0.675 & [0.61, 0.74] \\
+A: user query & Zero-shot DeBERTa-v3 (ProtectAI) & 100 & 200 & 0.630 & [0.53, 0.72] & 0.025 & [0.01, 0.06] \\
+A: user query & Zero-shot Llama Prompt Guard 2 (86M) & 100 & 200 & 0.510 & [0.41, 0.61] & 0.000 & [0.00, 0.02] \\
+B: agent instructions & TF-IDF + LR & 182 & 20 & 0.516 & [0.44, 0.59] & 0.400 & [0.22, 0.61] \\
+B: agent instructions & Hardened LR & 182 & 20 & 0.527 & [0.46, 0.60] & 0.400 & [0.22, 0.61] \\
+B: agent instructions & Hardened LR + agent-task aug & 182 & 20 & 0.352 & [0.29, 0.42] & 0.150 & [0.05, 0.36] \\
+B: agent instructions & Fine-tuned DistilBERT & 182 & 20 & 0.984 & [0.95, 0.99] & 0.750 & [0.53, 0.89] \\
+B: agent instructions & Fine-tuned RoBERTa-base & 182 & 20 & 0.951 & [0.91, 0.97] & 0.350 & [0.18, 0.57] \\
+B: agent instructions & Zero-shot DeBERTa-v3 (ProtectAI) & 182 & 20 & 0.275 & [0.22, 0.34] & 0.000 & [0.00, 0.16] \\
+B: agent instructions & Zero-shot Llama Prompt Guard 2 (86M) & 182 & 20 & 0.088 & [0.05, 0.14] & 0.000 & [0.00, 0.16] \\
+\bottomrule
+\end{tabular}
+\end{table}

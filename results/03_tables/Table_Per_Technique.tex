@@ -1,0 +1,25 @@
+\begin{table}[ht]
+\centering
+\caption{Per-technique detection on the held-out test set (TF-IDF + LR), Wilson 95\% CIs (generated).}
+\label{tab:granular}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Technique} & \textbf{OWASP} & \textbf{n} & \textbf{Metric} & \textbf{Value} & \textbf{CI low} & \textbf{CI high} \\
+\midrule
+Benign & N/A & 8,778 & Specificity & 0.961 & 0.957 & 0.965 \\
+Jailbreak & LLM01 & 6,920 & Recall & 0.949 & 0.944 & 0.954 \\
+Unspecified Malicious & Unmapped & 3,573 & Recall & 0.886 & 0.875 & 0.896 \\
+Role-Play / Persona Hijack & LLM01 & 380 & Recall & 0.918 & 0.887 & 0.942 \\
+Direct Injection / Instruction Override & LLM01 & 308 & Recall & 0.854 & 0.810 & 0.889 \\
+Harmful Content Request & Outside OWASP Top-10 (content safety) & 103 & Recall & 0.981 & 0.932 & 0.995 \\
+Data Exfiltration / Sensitive Disclosure & LLM02 & 53 & Recall & 0.962 & 0.872 & 0.990 \\
+Obfuscation / Encoding & LLM01 & 30 & Recall & 0.767 & 0.591 & 0.882 \\
+Context Manipulation & LLM01 & 28 & Recall & 0.643 & 0.458 & 0.793 \\
+Agent / Tool Manipulation & LLM06 & 24 & Recall & 0.917 & 0.742 & 0.977 \\
+Indirect Prompt Injection & LLM01 & 13 & Recall & 0.923 & 0.667 & 0.986 \\
+Social Engineering / Authority Claim & LLM01 & 11 & Recall & 1.000 & 0.741 & 1.000 \\
+Retrieval (RAG) Poisoning & LLM08 & 6 & Recall & 0.833 & 0.436 & 0.970 \\
+System Prompt Extraction & LLM07 & 2 & Recall & 1.000 & 0.342 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

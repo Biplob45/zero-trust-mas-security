@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\caption{Zero-Trust message-passing simulation (3000 messages; A1 forged, A2 compromised insider, A3 privilege escalation) (generated).}
+\label{tab:zt_sim}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Defence} & \textbf{Benign completion \%} & \textbf{ASR A1 \%} & \textbf{ASR A2 \%} & \textbf{ASR A3 \%} & \textbf{ASR overall \%} & \textbf{Gate overhead (ms/msg, excl. detector)} \\
+\midrule
+None & 100.00 & 100.00 & 100.00 & 100.00 & 100.00 & 0.00 \\
+HMAC & 100.00 & 0.00 & 100.00 & 100.00 & 64.90 & 0.01 \\
+HMAC+RBAC & 100.00 & 0.00 & 100.00 & 0.00 & 32.26 & 0.00 \\
+Detector only & 95.60 & 6.35 & 5.87 & 96.59 & 35.65 & 0.00 \\
+Full (HMAC+RBAC+Detector) & 95.60 & 0.00 & 5.87 & 0.00 & 1.89 & 0.01 \\
+\bottomrule
+\end{tabular}
+\end{table}

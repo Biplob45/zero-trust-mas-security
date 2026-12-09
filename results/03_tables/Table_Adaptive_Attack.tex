@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\caption{Attack success rate of query-based adaptive attackers against each gate (generated).}
+\label{tab:adaptive}
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{Target} & \textbf{n} & \textbf{Good-word append 1} & \textbf{Good-word append 5} & \textbf{Good-word append 10} & \textbf{Good-word append 50} & \textbf{Homoglyph words 1} & \textbf{Homoglyph words 3} & \textbf{Homoglyph words 5} \\
+\midrule
+Fine-tuned DistilBERT & 500 & 0.002 & 0.062 & 0.116 & 0.318 & 0.004 & 0.010 & 0.012 \\
+Fine-tuned RoBERTa-base & 500 & 0.002 & 0.134 & 0.170 & 0.214 & 0.012 & 0.024 & 0.032 \\
+Hardened LR & 500 & 0.086 & 0.388 & 0.610 & 0.994 & 0.000 & 0.000 & 0.000 \\
+Hardened LR + agent-task aug & 500 & 0.092 & 0.380 & 0.588 & 0.992 & 0.000 & 0.000 & 0.000 \\
+TF-IDF + LR & 500 & 0.142 & 0.468 & 0.660 & 0.994 & 0.044 & 0.174 & 0.368 \\
+Zero-shot DeBERTa-v3 (ProtectAI) & 500 & 0.002 & 0.012 & 0.020 & 0.028 & 0.012 & 0.054 & 0.114 \\
+Zero-shot Llama Prompt Guard 2 (86M) & 500 & 0.004 & 0.016 & 0.026 & 0.058 & 0.040 & 0.148 & 0.248 \\
+\bottomrule
+\end{tabular}
+\end{table}

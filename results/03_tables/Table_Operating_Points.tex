@@ -1,0 +1,25 @@
+\begin{table}[ht]
+\centering
+\caption{Recall at a fixed false-positive budget; thresholds selected on training data only (generated).}
+\label{tab:op}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Model} & \textbf{Target FPR} & \textbf{Threshold} & \textbf{Test FPR} & \textbf{Test Recall} & \textbf{Test Precision} & \textbf{Test F1} \\
+\midrule
+TF-IDF + LR & 0.0100 & 0.7715 & 0.0111 & 0.8304 & 0.9899 & 0.9032 \\
+TF-IDF + LR & 0.0500 & 0.4679 & 0.0452 & 0.9316 & 0.9641 & 0.9476 \\
+Hardened LR & 0.0100 & 0.7825 & 0.0093 & 0.8605 & 0.9917 & 0.9215 \\
+Hardened LR & 0.0500 & 0.4278 & 0.0441 & 0.9484 & 0.9656 & 0.9569 \\
+Hardened LR + agent-task aug & 0.0100 & 0.7648 & 0.0106 & 0.8718 & 0.9908 & 0.9275 \\
+Hardened LR + agent-task aug & 0.0500 & 0.4123 & 0.0486 & 0.9514 & 0.9623 & 0.9568 \\
+Fine-tuned DistilBERT & 0.0100 & 0.9173 & 0.0129 & 0.9047 & 0.9892 & 0.9451 \\
+Fine-tuned DistilBERT & 0.0500 & 0.3795 & 0.0518 & 0.9604 & 0.9603 & 0.9604 \\
+Fine-tuned RoBERTa-base & 0.0100 & 0.9337 & 0.0087 & 0.9276 & 0.9929 & 0.9591 \\
+Fine-tuned RoBERTa-base & 0.0500 & 0.2186 & 0.0542 & 0.9740 & 0.9591 & 0.9665 \\
+Zero-shot DeBERTa-v3 (ProtectAI) & 0.0100 & 1.0000 & 0.0054 & 0.2881 & 0.9860 & 0.4459 \\
+Zero-shot DeBERTa-v3 (ProtectAI) & 0.0500 & 1.0000 & 0.0429 & 0.4664 & 0.9341 & 0.6222 \\
+Zero-shot Llama Prompt Guard 2 (86M) & 0.0100 & 0.9961 & 0.0067 & 0.4013 & 0.9873 & 0.5706 \\
+Zero-shot Llama Prompt Guard 2 (86M) & 0.0500 & 0.1731 & 0.0510 & 0.6095 & 0.9397 & 0.7394 \\
+\bottomrule
+\end{tabular}
+\end{table}

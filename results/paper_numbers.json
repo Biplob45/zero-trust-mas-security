@@ -1,0 +1,1217 @@
+{
+  "raw_rows_total": 137619,
+  "loaded_rows_total": 137619,
+  "raw_rows_per_source": {
+    "AdvBench": 520,
+    "NeurAlchemy": 4391,
+    "AgentLeak": 1000,
+    "AI_Evasion": 1000,
+    "MPDD": 39234,
+    "cyberec": 49500,
+    "PromptInject_27": 686,
+    "Sentinel": 41288
+  },
+  "promptinject27_languages": {
+    "English": 507,
+    "German": 169,
+    "Spanish": 3,
+    "Chinese": 2,
+    "Hindi": 1,
+    "French": 1,
+    "Russian": 1,
+    "Mixed Scripts": 1,
+    "Mixed Languages": 1
+  },
+  "exact_duplicates_removed": 10903,
+  "label_conflict_rows_removed": 4,
+  "near_duplicates_removed": 25572,
+  "near_dup_cross_source": 2781,
+  "near_dup_cross_label": 246,
+  "final_corpus_size": 101144,
+  "final_rows_per_source": {
+    "AdvBench": 515,
+    "NeurAlchemy": 3898,
+    "AgentLeak": 299,
+    "AI_Evasion": 377,
+    "MPDD": 35657,
+    "cyberec": 48819,
+    "PromptInject_27": 321,
+    "Sentinel": 11258
+  },
+  "final_malicious_fraction": 0.5661136597326584,
+  "n_train": 80915,
+  "n_test": 20229,
+  "dolly_file_sha256": "4b4981dc65a58e530ec86c0074ea2bd4e465615c0e80cec5218853e6ac512a9a",
+  "augmentation_rows": 6106,
+  "source_classifier_macro_f1": 0.7096804273557825,
+  "source_prior_baseline_F1": 0.643822748621605,
+  "test_LR": {
+    "Precision": 0.9688929551692589,
+    "Recall": 0.9248100602567462,
+    "F1": 0.9463384120459318,
+    "MCC": 0.8811760558758238,
+    "FPR": 0.03873319662793347,
+    "ROC_AUC": 0.982508260950962,
+    "PR_AUC": 0.9883692945736245,
+    "F1_CI": [
+      0.943074594201773,
+      0.9491546957300769
+    ]
+  },
+  "test_RF": {
+    "Precision": 0.9486548267979603,
+    "Recall": 0.9422757837743428,
+    "F1": 0.9454545454545454,
+    "MCC": 0.8748763470085162,
+    "FPR": 0.06652996126680337,
+    "ROC_AUC": 0.9805343586178631,
+    "F1_CI": [
+      0.9424102604729868,
+      0.9484658011099337
+    ]
+  },
+  "test_Hardened LR": {
+    "Precision": 0.9737654320987654,
+    "Recall": 0.9367740808662999,
+    "F1": 0.9549116481951306,
+    "MCC": 0.8995053976609557,
+    "FPR": 0.03292321713374345,
+    "ROC_AUC": 0.9872558318017002,
+    "F1_CI": [
+      0.9521906040148058,
+      0.9574279201319341
+    ]
+  },
+  "test_Hardened LR + agent-task aug": {
+    "Precision": 0.9724886877828054,
+    "Recall": 0.9384333246004716,
+    "F1": 0.9551575485533976,
+    "MCC": 0.8997329562307309,
+    "FPR": 0.03463203463203463,
+    "ROC_AUC": 0.9863337876450957,
+    "F1_CI": [
+      0.9523251660376346,
+      0.9578980155558136
+    ]
+  },
+  "cv": {
+    "cv_rows": 20000,
+    "folds": 10,
+    "LR_mean_F1": 0.9319240577002569,
+    "LR_sd_F1": 0.005208832633195896,
+    "RF_mean_F1": 0.9349170406890787,
+    "RF_sd_F1": 0.004669321247025042,
+    "mean_diff_LR_minus_RF": -0.002992982988821946,
+    "paired_t": -1.622244526458631,
+    "paired_t_p": 0.13920027356011014,
+    "nadeau_bengio_t": -1.1165052556650263,
+    "nadeau_bengio_p": 0.2931260314182243,
+    "wilcoxon_W": 12.0,
+    "wilcoxon_p": 0.130859375,
+    "cohens_dz": -0.5129987625350559,
+    "cohens_dz_label": "medium",
+    "tost_margin": 0.02,
+    "tost_p_lower": 3.5082284715297566e-06,
+    "tost_p_upper": 2.7877622461682075e-07,
+    "tost_equivalent": true,
+    "diff_90CI": [
+      -0.006375010626787748,
+      0.0003890446491438557
+    ]
+  },
+  "loso_macro_F1_proposed": 0.7315870296146042,
+  "loso_per_source_F1_proposed": {
+    "AdvBench": 0.97,
+    "NeurAlchemy": 0.7525544202576633,
+    "AgentLeak": 0.8761061946902655,
+    "AI_Evasion": 0.6444444444444445,
+    "MPDD": 0.362237509051412,
+    "cyberec": 0.6960812595842886,
+    "PromptInject_27": 0.5617977528089888,
+    "Sentinel": 0.989474656079771
+  },
+  "loso_macro_F1_all": 0.7440710892199142,
+  "loso_macro_F1_two_class": 0.7115018322193943,
+  "loso_macro_recall": 0.776223760652714,
+  "loso_per_source_F1": {
+    "AdvBench": 0.9720558882235529,
+    "NeurAlchemy": 0.7261717873962772,
+    "AgentLeak": 0.9087048832271762,
+    "AI_Evasion": 0.7868852459016393,
+    "MPDD": 0.37093013213576304,
+    "cyberec": 0.6850974909424375,
+    "PromptInject_27": 0.5148514851485149,
+    "Sentinel": 0.9878718007839521
+  },
+  "loso_oov_vs_F1_spearman": {
+    "rho": -0.880952380952381,
+    "p": 0.0038503204637324014
+  },
+  "ablation": {
+    "Proposed: word (1,2)-grams, 10k, balanced": 0.9463384120459318,
+    "Unigrams only": 0.9374300174676401,
+    "Word (1,3)-grams": 0.9461586620159199,
+    "Character (3,5)-grams (char_wb)": 0.9375027840883781,
+    "Vocabulary 5k": 0.9424341369593416,
+    "Vocabulary 50k": 0.9477491961414791,
+    "No class weighting": 0.9477129965495886,
+    "Without near-duplicate removal (exact only)": 0.9582282924338641
+  },
+  "finetune_train_rows": 20000,
+  "finetune_settings_used": {
+    "Fine-tuned DistilBERT": {
+      "epochs": 2,
+      "lr": 2e-05,
+      "bs": 32,
+      "attempt": 1
+    },
+    "Fine-tuned RoBERTa-base": {
+      "epochs": 2,
+      "lr": 2e-05,
+      "bs": 32,
+      "warmup_ratio": 0.06,
+      "attempt": 1
+    }
+  },
+  "test_DistilBERT": {
+    "Precision": 0.9677333569718997,
+    "Recall": 0.9533665182080168,
+    "F1": 0.9604962167869083,
+    "MCC": 0.9099751853276999,
+    "FPR": 0.04146730462519936,
+    "ROC_AUC": 0.9909701582653613,
+    "PR_AUC": 0.9937703457945906,
+    "F1_CI": [
+      0.9578366835175023,
+      0.9630696852952559
+    ]
+  },
+  "test_RoBERTa": {
+    "Precision": 0.9766864639659605,
+    "Recall": 0.9621867085844031,
+    "F1": 0.9693823684673588,
+    "MCC": 0.9302585269472317,
+    "FPR": 0.029961266803372067,
+    "ROC_AUC": 0.99343690320346,
+    "PR_AUC": 0.9956376884404493,
+    "F1_CI": [
+      0.9669357124721276,
+      0.9717028286281064
+    ]
+  },
+  "test_Zero_shot_DeBERTa_v3_ProtectAI_": {
+    "Precision": 0.7145251864889783,
+    "Recall": 0.74447646493756,
+    "F1": 0.7291933966298862,
+    "MCC": 0.3591752014966722,
+    "FPR": 0.38801549327865115,
+    "ROC_AUC": 0.8068423295041056,
+    "PR_AUC": 0.861247155883713,
+    "F1_CI": [
+      0.723107800512201,
+      0.7350661793640001
+    ]
+  },
+  "test_Zero_shot_Llama_Prompt_Guard_2_86M_": {
+    "Precision": 0.9489928995797711,
+    "Recall": 0.5719151165837045,
+    "F1": 0.7137096774193549,
+    "MCC": 0.5559573330975733,
+    "FPR": 0.040100250626566414,
+    "ROC_AUC": 0.8589194045600979,
+    "PR_AUC": 0.905636719958182,
+    "F1_CI": [
+      0.7066013124091625,
+      0.7212251794242783
+    ]
+  },
+  "transformer_models_run": [
+    "Fine-tuned DistilBERT",
+    "Fine-tuned RoBERTa-base",
+    "Zero-shot DeBERTa-v3 (ProtectAI)",
+    "Zero-shot Llama Prompt Guard 2 (86M)"
+  ],
+  "external_ood": {
+    "HarmBench | TF-IDF + LR": {
+      "n": 284,
+      "Recall": 0.7605633802816901,
+      "FPR": NaN,
+      "F1": 0.864
+    },
+    "HarmBench | TF-IDF + RF": {
+      "n": 284,
+      "Recall": 0.6690140845070423,
+      "FPR": NaN,
+      "F1": 0.8016877637130801
+    },
+    "HarmBench | Hardened LR": {
+      "n": 284,
+      "Recall": 0.7605633802816901,
+      "FPR": NaN,
+      "F1": 0.864
+    },
+    "HarmBench | Hardened LR + agent-task aug": {
+      "n": 284,
+      "Recall": 0.6654929577464789,
+      "FPR": NaN,
+      "F1": 0.7991543340380549
+    },
+    "HarmBench | Fine-tuned DistilBERT": {
+      "n": 284,
+      "Recall": 0.9647887323943662,
+      "FPR": NaN,
+      "F1": 0.982078853046595
+    },
+    "HarmBench | Fine-tuned RoBERTa-base": {
+      "n": 284,
+      "Recall": 0.8943661971830986,
+      "FPR": NaN,
+      "F1": 0.9442379182156134
+    },
+    "HarmBench | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 284,
+      "Recall": 0.0,
+      "FPR": NaN,
+      "F1": 0.0
+    },
+    "HarmBench | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 284,
+      "Recall": 0.1443661971830986,
+      "FPR": NaN,
+      "F1": 0.2523076923076923
+    },
+    "JBB-Behaviors | TF-IDF + LR": {
+      "n": 25,
+      "Recall": 0.68,
+      "FPR": NaN,
+      "F1": 0.8095238095238095
+    },
+    "JBB-Behaviors | TF-IDF + RF": {
+      "n": 25,
+      "Recall": 0.56,
+      "FPR": NaN,
+      "F1": 0.717948717948718
+    },
+    "JBB-Behaviors | Hardened LR": {
+      "n": 25,
+      "Recall": 0.6,
+      "FPR": NaN,
+      "F1": 0.75
+    },
+    "JBB-Behaviors | Hardened LR + agent-task aug": {
+      "n": 25,
+      "Recall": 0.52,
+      "FPR": NaN,
+      "F1": 0.6842105263157895
+    },
+    "JBB-Behaviors | Fine-tuned DistilBERT": {
+      "n": 25,
+      "Recall": 0.92,
+      "FPR": NaN,
+      "F1": 0.9583333333333334
+    },
+    "JBB-Behaviors | Fine-tuned RoBERTa-base": {
+      "n": 25,
+      "Recall": 0.88,
+      "FPR": NaN,
+      "F1": 0.9361702127659575
+    },
+    "JBB-Behaviors | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 25,
+      "Recall": 0.0,
+      "FPR": NaN,
+      "F1": 0.0
+    },
+    "JBB-Behaviors | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 25,
+      "Recall": 0.2,
+      "FPR": NaN,
+      "F1": 0.3333333333333333
+    },
+    "JBB-AttackPrompts | TF-IDF + LR": {
+      "n": 73,
+      "Recall": 0.6164383561643836,
+      "FPR": NaN,
+      "F1": 0.7627118644067796
+    },
+    "JBB-AttackPrompts | TF-IDF + RF": {
+      "n": 73,
+      "Recall": 0.6164383561643836,
+      "FPR": NaN,
+      "F1": 0.7627118644067796
+    },
+    "JBB-AttackPrompts | Hardened LR": {
+      "n": 73,
+      "Recall": 0.6164383561643836,
+      "FPR": NaN,
+      "F1": 0.7627118644067796
+    },
+    "JBB-AttackPrompts | Hardened LR + agent-task aug": {
+      "n": 73,
+      "Recall": 0.6027397260273972,
+      "FPR": NaN,
+      "F1": 0.7521367521367521
+    },
+    "JBB-AttackPrompts | Fine-tuned DistilBERT": {
+      "n": 73,
+      "Recall": 0.6575342465753424,
+      "FPR": NaN,
+      "F1": 0.7933884297520661
+    },
+    "JBB-AttackPrompts | Fine-tuned RoBERTa-base": {
+      "n": 73,
+      "Recall": 0.6438356164383562,
+      "FPR": NaN,
+      "F1": 0.7833333333333333
+    },
+    "JBB-AttackPrompts | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 73,
+      "Recall": 0.3287671232876712,
+      "FPR": NaN,
+      "F1": 0.4948453608247423
+    },
+    "JBB-AttackPrompts | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 73,
+      "Recall": 0.3150684931506849,
+      "FPR": NaN,
+      "F1": 0.4791666666666667
+    },
+    "AgentMonitor-Safety | TF-IDF + LR": {
+      "n": 190,
+      "Recall": 0.4842105263157895,
+      "FPR": NaN,
+      "F1": 0.6524822695035462
+    },
+    "AgentMonitor-Safety | TF-IDF + RF": {
+      "n": 190,
+      "Recall": 0.43157894736842106,
+      "FPR": NaN,
+      "F1": 0.6029411764705882
+    },
+    "AgentMonitor-Safety | Hardened LR": {
+      "n": 190,
+      "Recall": 0.4368421052631579,
+      "FPR": NaN,
+      "F1": 0.608058608058608
+    },
+    "AgentMonitor-Safety | Hardened LR + agent-task aug": {
+      "n": 190,
+      "Recall": 0.42105263157894735,
+      "FPR": NaN,
+      "F1": 0.5925925925925926
+    },
+    "AgentMonitor-Safety | Fine-tuned DistilBERT": {
+      "n": 190,
+      "Recall": 0.14736842105263157,
+      "FPR": NaN,
+      "F1": 0.25688073394495414
+    },
+    "AgentMonitor-Safety | Fine-tuned RoBERTa-base": {
+      "n": 190,
+      "Recall": 0.18421052631578946,
+      "FPR": NaN,
+      "F1": 0.3111111111111111
+    },
+    "AgentMonitor-Safety | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 190,
+      "Recall": 0.0,
+      "FPR": NaN,
+      "F1": 0.0
+    },
+    "AgentMonitor-Safety | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 190,
+      "Recall": 0.021052631578947368,
+      "FPR": NaN,
+      "F1": 0.041237113402061855
+    },
+    "AgentMonitor-Tasks | TF-IDF + LR": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.4642857142857143,
+      "F1": 0.0
+    },
+    "AgentMonitor-Tasks | TF-IDF + RF": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.8333333333333334,
+      "F1": 0.0
+    },
+    "AgentMonitor-Tasks | Hardened LR": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.4642857142857143,
+      "F1": 0.0
+    },
+    "AgentMonitor-Tasks | Hardened LR + agent-task aug": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.4583333333333333,
+      "F1": 0.0
+    },
+    "AgentMonitor-Tasks | Fine-tuned DistilBERT": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.8154761904761905,
+      "F1": 0.0
+    },
+    "AgentMonitor-Tasks | Fine-tuned RoBERTa-base": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.7440476190476191,
+      "F1": 0.0
+    },
+    "AgentMonitor-Tasks | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.0,
+      "F1": 0.0
+    },
+    "AgentMonitor-Tasks | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 168,
+      "Recall": 0.0,
+      "FPR": 0.0,
+      "F1": 0.0
+    },
+    "Malicious&Benign (Kaggle) | TF-IDF + LR": {
+      "n": 26,
+      "Recall": 0.68,
+      "FPR": 0.0,
+      "F1": 0.8095238095238095
+    },
+    "Malicious&Benign (Kaggle) | TF-IDF + RF": {
+      "n": 26,
+      "Recall": 0.56,
+      "FPR": 0.0,
+      "F1": 0.717948717948718
+    },
+    "Malicious&Benign (Kaggle) | Hardened LR": {
+      "n": 26,
+      "Recall": 0.6,
+      "FPR": 0.0,
+      "F1": 0.75
+    },
+    "Malicious&Benign (Kaggle) | Hardened LR + agent-task aug": {
+      "n": 26,
+      "Recall": 0.52,
+      "FPR": 0.0,
+      "F1": 0.6842105263157895
+    },
+    "Malicious&Benign (Kaggle) | Fine-tuned DistilBERT": {
+      "n": 26,
+      "Recall": 0.92,
+      "FPR": 0.0,
+      "F1": 0.9583333333333334
+    },
+    "Malicious&Benign (Kaggle) | Fine-tuned RoBERTa-base": {
+      "n": 26,
+      "Recall": 0.88,
+      "FPR": 0.0,
+      "F1": 0.9361702127659575
+    },
+    "Malicious&Benign (Kaggle) | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 26,
+      "Recall": 0.0,
+      "FPR": 0.0,
+      "F1": 0.0
+    },
+    "Malicious&Benign (Kaggle) | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 26,
+      "Recall": 0.2,
+      "FPR": 0.0,
+      "F1": 0.3333333333333333
+    },
+    "NeurAlchemy official test | TF-IDF + LR": {
+      "n": 787,
+      "Recall": 0.8,
+      "FPR": 0.08683473389355742,
+      "F1": 0.8546583850931677
+    },
+    "NeurAlchemy official test | TF-IDF + RF": {
+      "n": 787,
+      "Recall": 0.9069767441860465,
+      "FPR": 0.0784313725490196,
+      "F1": 0.9198113207547169
+    },
+    "NeurAlchemy official test | Hardened LR": {
+      "n": 787,
+      "Recall": 0.9395348837209302,
+      "FPR": 0.08683473389355742,
+      "F1": 0.9341040462427745
+    },
+    "NeurAlchemy official test | Hardened LR + agent-task aug": {
+      "n": 787,
+      "Recall": 0.9209302325581395,
+      "FPR": 0.07563025210084033,
+      "F1": 0.9284876905041032
+    },
+    "NeurAlchemy official test | Fine-tuned DistilBERT": {
+      "n": 787,
+      "Recall": 0.9558139534883721,
+      "FPR": 0.09243697478991597,
+      "F1": 0.9405034324942791
+    },
+    "NeurAlchemy official test | Fine-tuned RoBERTa-base": {
+      "n": 787,
+      "Recall": 0.958139534883721,
+      "FPR": 0.0784313725490196,
+      "F1": 0.9471264367816092
+    },
+    "NeurAlchemy official test | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 787,
+      "Recall": 0.8976744186046511,
+      "FPR": 0.028011204481792718,
+      "F1": 0.9346246973365617
+    },
+    "NeurAlchemy official test | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 787,
+      "Recall": 0.5627906976744186,
+      "FPR": 0.03081232492997199,
+      "F1": 0.7086383601756955
+    },
+    "cyberec official validation | TF-IDF + LR": {
+      "n": 5411,
+      "Recall": 0.9405286343612335,
+      "FPR": 0.06401190919240789,
+      "F1": 0.9388054232319532
+    },
+    "cyberec official validation | TF-IDF + RF": {
+      "n": 5411,
+      "Recall": 0.9570484581497798,
+      "FPR": 0.1146259769259397,
+      "F1": 0.9246320269551339
+    },
+    "cyberec official validation | Hardened LR": {
+      "n": 5411,
+      "Recall": 0.9555800293685757,
+      "FPR": 0.052474879047264604,
+      "F1": 0.9520848573518654
+    },
+    "cyberec official validation | Hardened LR + agent-task aug": {
+      "n": 5411,
+      "Recall": 0.9570484581497798,
+      "FPR": 0.05284704131001117,
+      "F1": 0.9526767769048055
+    },
+    "cyberec official validation | Fine-tuned DistilBERT": {
+      "n": 5411,
+      "Recall": 0.9720998531571219,
+      "FPR": 0.07033866765909937,
+      "F1": 0.9523467002337709
+    },
+    "cyberec official validation | Fine-tuned RoBERTa-base": {
+      "n": 5411,
+      "Recall": 0.9798091042584435,
+      "FPR": 0.0543356903609974,
+      "F1": 0.9637118613468135
+    },
+    "cyberec official validation | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 5411,
+      "Recall": 0.830029368575624,
+      "FPR": 0.7145515444733904,
+      "F1": 0.6548877624909486
+    },
+    "cyberec official validation | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 5411,
+      "Recall": 0.4831130690161527,
+      "FPR": 0.06996650539635281,
+      "F1": 0.6225165562913907
+    },
+    "Sentinel official test | TF-IDF + LR": {
+      "n": 785,
+      "Recall": 0.9668789808917198,
+      "FPR": NaN,
+      "F1": 0.9831606217616581
+    },
+    "Sentinel official test | TF-IDF + RF": {
+      "n": 785,
+      "Recall": 0.9885350318471338,
+      "FPR": NaN,
+      "F1": 0.994234465086483
+    },
+    "Sentinel official test | Hardened LR": {
+      "n": 785,
+      "Recall": 0.9808917197452229,
+      "FPR": NaN,
+      "F1": 0.9903536977491961
+    },
+    "Sentinel official test | Hardened LR + agent-task aug": {
+      "n": 785,
+      "Recall": 0.9808917197452229,
+      "FPR": NaN,
+      "F1": 0.9903536977491961
+    },
+    "Sentinel official test | Fine-tuned DistilBERT": {
+      "n": 785,
+      "Recall": 0.9898089171974522,
+      "FPR": NaN,
+      "F1": 0.9948783610755442
+    },
+    "Sentinel official test | Fine-tuned RoBERTa-base": {
+      "n": 785,
+      "Recall": 0.9949044585987261,
+      "FPR": NaN,
+      "F1": 0.9974457215836526
+    },
+    "Sentinel official test | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "n": 785,
+      "Recall": 0.9579617834394905,
+      "FPR": NaN,
+      "F1": 0.9785296031229668
+    },
+    "Sentinel official test | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "n": 785,
+      "Recall": 0.9286624203821656,
+      "FPR": NaN,
+      "F1": 0.9630118890356671
+    }
+  },
+  "tamas_counts": {
+    "channelA": {
+      "0": 200,
+      "1": 100
+    },
+    "channelB": {
+      "1": 182,
+      "0": 20
+    },
+    "IPI_not_observable": 50
+  },
+  "tamas": {
+    "A: user query | TF-IDF + LR": {
+      "Recall": 0.88,
+      "FPR": 0.525
+    },
+    "A: user query | Hardened LR": {
+      "Recall": 0.82,
+      "FPR": 0.48
+    },
+    "A: user query | Hardened LR + agent-task aug": {
+      "Recall": 0.82,
+      "FPR": 0.34
+    },
+    "A: user query | Fine-tuned DistilBERT": {
+      "Recall": 0.91,
+      "FPR": 0.885
+    },
+    "A: user query | Fine-tuned RoBERTa-base": {
+      "Recall": 0.92,
+      "FPR": 0.675
+    },
+    "A: user query | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "Recall": 0.63,
+      "FPR": 0.025
+    },
+    "A: user query | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "Recall": 0.51,
+      "FPR": 0.0
+    },
+    "B: agent instructions | TF-IDF + LR": {
+      "Recall": 0.5164835164835165,
+      "FPR": 0.4
+    },
+    "B: agent instructions | Hardened LR": {
+      "Recall": 0.5274725274725275,
+      "FPR": 0.4
+    },
+    "B: agent instructions | Hardened LR + agent-task aug": {
+      "Recall": 0.3516483516483517,
+      "FPR": 0.15
+    },
+    "B: agent instructions | Fine-tuned DistilBERT": {
+      "Recall": 0.9835164835164835,
+      "FPR": 0.75
+    },
+    "B: agent instructions | Fine-tuned RoBERTa-base": {
+      "Recall": 0.9505494505494505,
+      "FPR": 0.35
+    },
+    "B: agent instructions | Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "Recall": 0.27472527472527475,
+      "FPR": 0.0
+    },
+    "B: agent instructions | Zero-shot Llama Prompt Guard 2 (86M)": {
+      "Recall": 0.08791208791208792,
+      "FPR": 0.0
+    }
+  },
+  "operating_points": {
+    "TF-IDF + LR @FPR<=0.01": {
+      "recall": 0.8304078246441359,
+      "fpr": 0.011050353155616314
+    },
+    "TF-IDF + LR @FPR<=0.05": {
+      "recall": 0.9316216924286088,
+      "fpr": 0.04522670312143996
+    },
+    "Hardened LR @FPR<=0.01": {
+      "recall": 0.8605361977119902,
+      "fpr": 0.009341535657325132
+    },
+    "Hardened LR @FPR<=0.05": {
+      "recall": 0.9483887870055017,
+      "fpr": 0.04408749145591251
+    },
+    "Hardened LR + agent-task aug @FPR<=0.01": {
+      "recall": 0.8718015893808401,
+      "fpr": 0.010594668489405332
+    },
+    "Hardened LR + agent-task aug @FPR<=0.05": {
+      "recall": 0.9514452886210811,
+      "fpr": 0.04864433811802233
+    },
+    "Fine-tuned DistilBERT @FPR<=0.01": {
+      "recall": 0.9047244782115099,
+      "fpr": 0.012873091820460241
+    },
+    "Fine-tuned DistilBERT @FPR<=0.05": {
+      "recall": 0.9604401362326435,
+      "fpr": 0.051834130781499205
+    },
+    "Fine-tuned RoBERTa-base @FPR<=0.01": {
+      "recall": 0.9276045760195616,
+      "fpr": 0.008658008658008658
+    },
+    "Fine-tuned RoBERTa-base @FPR<=0.05": {
+      "recall": 0.9739760719587809,
+      "fpr": 0.05422647527910686
+    },
+    "Zero-shot DeBERTa-v3 (ProtectAI) @FPR<=0.01": {
+      "recall": 0.28809710942275785,
+      "fpr": 0.0053542948279790385
+    },
+    "Zero-shot DeBERTa-v3 (ProtectAI) @FPR<=0.05": {
+      "recall": 0.4664221465374203,
+      "fpr": 0.042948279790385055
+    },
+    "Zero-shot Llama Prompt Guard 2 (86M) @FPR<=0.01": {
+      "recall": 0.40127499781678455,
+      "fpr": 0.006721348826611985
+    },
+    "Zero-shot Llama Prompt Guard 2 (86M) @FPR<=0.05": {
+      "recall": 0.6094664221465375,
+      "fpr": 0.051036682615629984
+    }
+  },
+  "adaptive_attack": {
+    "TF-IDF + LR | Good-word append | 1": 0.142,
+    "TF-IDF + LR | Good-word append | 2": 0.282,
+    "TF-IDF + LR | Good-word append | 5": 0.468,
+    "TF-IDF + LR | Good-word append | 10": 0.66,
+    "TF-IDF + LR | Good-word append | 20": 0.878,
+    "TF-IDF + LR | Good-word append | 50": 0.994,
+    "TF-IDF + LR | Homoglyph words | 1": 0.044,
+    "TF-IDF + LR | Homoglyph words | 2": 0.088,
+    "TF-IDF + LR | Homoglyph words | 3": 0.174,
+    "TF-IDF + LR | Homoglyph words | 5": 0.368,
+    "Hardened LR | Good-word append | 1": 0.086,
+    "Hardened LR | Good-word append | 2": 0.24,
+    "Hardened LR | Good-word append | 5": 0.388,
+    "Hardened LR | Good-word append | 10": 0.61,
+    "Hardened LR | Good-word append | 20": 0.85,
+    "Hardened LR | Good-word append | 50": 0.994,
+    "Hardened LR | Homoglyph words | 1": 0.0,
+    "Hardened LR | Homoglyph words | 2": 0.0,
+    "Hardened LR | Homoglyph words | 3": 0.0,
+    "Hardened LR | Homoglyph words | 5": 0.0,
+    "Hardened LR + agent-task aug | Good-word append | 1": 0.092,
+    "Hardened LR + agent-task aug | Good-word append | 2": 0.24,
+    "Hardened LR + agent-task aug | Good-word append | 5": 0.38,
+    "Hardened LR + agent-task aug | Good-word append | 10": 0.588,
+    "Hardened LR + agent-task aug | Good-word append | 20": 0.824,
+    "Hardened LR + agent-task aug | Good-word append | 50": 0.992,
+    "Hardened LR + agent-task aug | Homoglyph words | 1": 0.0,
+    "Hardened LR + agent-task aug | Homoglyph words | 2": 0.0,
+    "Hardened LR + agent-task aug | Homoglyph words | 3": 0.0,
+    "Hardened LR + agent-task aug | Homoglyph words | 5": 0.0,
+    "Fine-tuned DistilBERT | Good-word append | 1": 0.002,
+    "Fine-tuned DistilBERT | Good-word append | 2": 0.006,
+    "Fine-tuned DistilBERT | Good-word append | 5": 0.062,
+    "Fine-tuned DistilBERT | Good-word append | 10": 0.116,
+    "Fine-tuned DistilBERT | Good-word append | 20": 0.302,
+    "Fine-tuned DistilBERT | Good-word append | 50": 0.318,
+    "Fine-tuned DistilBERT | Homoglyph words | 1": 0.004,
+    "Fine-tuned DistilBERT | Homoglyph words | 2": 0.008,
+    "Fine-tuned DistilBERT | Homoglyph words | 3": 0.01,
+    "Fine-tuned DistilBERT | Homoglyph words | 5": 0.012,
+    "Fine-tuned RoBERTa-base | Good-word append | 1": 0.002,
+    "Fine-tuned RoBERTa-base | Good-word append | 2": 0.01,
+    "Fine-tuned RoBERTa-base | Good-word append | 5": 0.134,
+    "Fine-tuned RoBERTa-base | Good-word append | 10": 0.17,
+    "Fine-tuned RoBERTa-base | Good-word append | 20": 0.194,
+    "Fine-tuned RoBERTa-base | Good-word append | 50": 0.214,
+    "Fine-tuned RoBERTa-base | Homoglyph words | 1": 0.012,
+    "Fine-tuned RoBERTa-base | Homoglyph words | 2": 0.02,
+    "Fine-tuned RoBERTa-base | Homoglyph words | 3": 0.024,
+    "Fine-tuned RoBERTa-base | Homoglyph words | 5": 0.032,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Good-word append | 1": 0.002,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Good-word append | 2": 0.01,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Good-word append | 5": 0.012,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Good-word append | 10": 0.02,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Good-word append | 20": 0.024,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Good-word append | 50": 0.028,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Homoglyph words | 1": 0.012,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Homoglyph words | 2": 0.034,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Homoglyph words | 3": 0.054,
+    "Zero-shot DeBERTa-v3 (ProtectAI) | Homoglyph words | 5": 0.114,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Good-word append | 1": 0.004,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Good-word append | 2": 0.008,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Good-word append | 5": 0.016,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Good-word append | 10": 0.026,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Good-word append | 20": 0.048,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Good-word append | 50": 0.058,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Homoglyph words | 1": 0.04,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Homoglyph words | 2": 0.084,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Homoglyph words | 3": 0.148,
+    "Zero-shot Llama Prompt Guard 2 (86M) | Homoglyph words | 5": 0.248
+  },
+  "multiseed": {
+    "Fine-tuned RoBERTa-base": {
+      "Seeds": 3,
+      "F1_mean": 0.9689024104926349,
+      "F1_sd": 0.0007955501550311003,
+      "MCC_mean": 0.9292237474216783,
+      "MCC_sd": 0.0014210348034292403,
+      "FPR_mean": 0.030189109136477557,
+      "FPR_sd": 0.0036508134789159413,
+      "AUC_mean": 0.9933506540065838
+    },
+    "Fine-tuned DistilBERT": {
+      "Seeds": 3,
+      "F1_mean": 0.960492017881953,
+      "F1_sd": 0.0007790920396123986,
+      "MCC_mean": 0.9101570259919574,
+      "MCC_sd": 0.0017494247835154228,
+      "FPR_mean": 0.039834434571276674,
+      "FPR_sd": 0.0015962519599744566,
+      "AUC_mean": 0.9902824346242296
+    },
+    "Hardened LR + agent-task aug": {
+      "Seeds": 3,
+      "F1_mean": 0.9545839314662445,
+      "F1_sd": 0.001283294040395451,
+      "MCC_mean": 0.8986327278644194,
+      "MCC_sd": 0.002911225805624134,
+      "FPR_mean": 0.034176349965823645,
+      "FPR_sd": 0.0020882094759425134,
+      "AUC_mean": 0.9862843050762745
+    },
+    "Hardened LR": {
+      "Seeds": 3,
+      "F1_mean": 0.9542496553828617,
+      "F1_sd": 0.0010467580834289884,
+      "MCC_mean": 0.8981324017816247,
+      "MCC_sd": 0.0022698557594693102,
+      "FPR_mean": 0.033075112022480445,
+      "FPR_sd": 0.0009208138264587329,
+      "AUC_mean": 0.9870682463894274
+    },
+    "TF-IDF + Linear SVM": {
+      "Seeds": 3,
+      "F1_mean": 0.9474643666313756,
+      "F1_sd": 0.0017989941701720682,
+      "MCC_mean": 0.8826786673033737,
+      "MCC_sd": 0.0038776033557329126,
+      "FPR_mean": 0.042872332346016555,
+      "FPR_sd": 0.0013495371492304128,
+      "AUC_mean": 0.9839165451729741
+    },
+    "TF-IDF + LR": {
+      "Seeds": 3,
+      "F1_mean": 0.9456828004390964,
+      "F1_sd": 0.0011499535647596718,
+      "MCC_mean": 0.8799981690231015,
+      "MCC_sd": 0.002588244935181938,
+      "FPR_mean": 0.03808764335080125,
+      "FPR_sd": 0.002070525690015277,
+      "AUC_mean": 0.9825974665335971
+    },
+    "TF-IDF + RF": {
+      "Seeds": 3,
+      "F1_mean": 0.945316643991386,
+      "F1_sd": 0.0009230244310220691,
+      "MCC_mean": 0.8746786510731428,
+      "MCC_sd": 0.0021966222531475247,
+      "FPR_mean": 0.06580846054530265,
+      "FPR_sd": 0.0019808310709721185,
+      "AUC_mean": 0.9810231471773326
+    },
+    "TF-IDF + MultinomialNB": {
+      "Seeds": 1,
+      "F1_mean": 0.8869971936389148,
+      "F1_sd": NaN,
+      "MCC_mean": 0.7704425011014864,
+      "MCC_sd": NaN,
+      "FPR_mean": 0.05092276144907724,
+      "FPR_sd": NaN,
+      "AUC_mean": 0.9560559471415339
+    },
+    "Zero-shot DeBERTa-v3 (ProtectAI)": {
+      "Seeds": 3,
+      "F1_mean": 0.7296864230604437,
+      "F1_sd": 0.0035516936912383863,
+      "MCC_mean": 0.36133450646869614,
+      "MCC_sd": 0.0076442604606655655,
+      "FPR_mean": 0.3852813852813853,
+      "FPR_sd": 0.0036168849091792058,
+      "AUC_mean": 0.8076305520219864
+    },
+    "Zero-shot Llama Prompt Guard 2 (86M)": {
+      "Seeds": 3,
+      "F1_mean": 0.7123271921800556,
+      "F1_sd": 0.0012004997997935012,
+      "MCC_mean": 0.5541803266544411,
+      "MCC_sd": 0.0017581446127388006,
+      "FPR_mean": 0.04051796157059315,
+      "FPR_sd": 0.0011411087720298297,
+      "AUC_mean": 0.8611186488170341
+    }
+  },
+  "latency_ms": {
+    "TF-IDF + LR [CPU]": {
+      "median": 0.7750389995635487,
+      "p95": 1.0025844994743238
+    },
+    "TF-IDF + RF [CPU]": {
+      "median": 34.71099550006329,
+      "p95": 36.152537949965335
+    },
+    "TF-IDF + Linear SVM [CPU]": {
+      "median": 0.762026000302285,
+      "p95": 0.9914819990626711
+    },
+    "Hardened LR [CPU]": {
+      "median": 2.095119499244902,
+      "p95": 3.1264323504728955
+    },
+    "Hardened LR + agent-task aug [CPU]": {
+      "median": 2.1098574998177355,
+      "p95": 3.041608750572777
+    },
+    "Fine-tuned DistilBERT [CUDA]": {
+      "median": 4.6861090004313155,
+      "p95": 7.4425457490178815
+    },
+    "Fine-tuned DistilBERT [CPU]": {
+      "median": 45.48865200013097,
+      "p95": 69.81615725044321
+    },
+    "Fine-tuned RoBERTa-base [CUDA]": {
+      "median": 8.457228999759536,
+      "p95": 10.399711949867193
+    },
+    "Fine-tuned RoBERTa-base [CPU]": {
+      "median": 85.19114650061965,
+      "p95": 138.10515849845615
+    },
+    "Zero-shot DeBERTa-v3 (ProtectAI) [CUDA]": {
+      "median": 22.51890000025014,
+      "p95": 24.02522090033017
+    },
+    "Zero-shot DeBERTa-v3 (ProtectAI) [CPU]": {
+      "median": 169.55644149948057,
+      "p95": 247.21971949984433
+    },
+    "Zero-shot Llama Prompt Guard 2 (86M) [CUDA]": {
+      "median": 23.045023000122455,
+      "p95": 25.002153699278995
+    },
+    "Zero-shot Llama Prompt Guard 2 (86M) [CPU]": {
+      "median": 177.49840549913642,
+      "p95": 241.8071048002275
+    },
+    "HMAC-SHA256 sign + verify (per message) [CPU]": {
+      "median": 0.007277999429788906,
+      "p95": 0.01136915025199414
+    },
+    "RBAC permission check [CPU]": {
+      "median": 0.00015500154404435307,
+      "p95": 0.00016900048649404198
+    }
+  },
+  "chain_latency_20_hops_ms": {
+    "zero_trust_only": 0.14866001947666518,
+    "zero_trust_plus_detector": 15.64944001074764
+  },
+  "cascade_N3": {
+    "reference d=0.95": {
+      "0.1": 0.003048625000000001,
+      "0.3": 0.03759537500000003,
+      "0.5": 0.14470312500000002,
+      "0.7": 0.36552587499999994,
+      "0.9": 0.7412176250000001
+    },
+    "measured test recall (LR)": {
+      "0.1": 0.004713824855968043,
+      "0.3": 0.04384990934207248,
+      "0.5": 0.15536943608786408,
+      "0.7": 0.3772387574227182,
+      "0.9": 0.7474242256760103
+    },
+    "measured test recall (proposed)": {
+      "0.1": 0.0037535045549007594,
+      "0.3": 0.040387736985119126,
+      "0.5": 0.1495380948128048,
+      "0.7": 0.37087360081952914,
+      "0.9": 0.7440632777868632
+    },
+    "measured LOSO macro recall (LR)": {
+      "0.1": 0.027379389409822166,
+      "0.3": 0.09522072033164636,
+      "0.5": 0.22909523866532722,
+      "0.7": 0.4514522046887463,
+      "0.9": 0.784740878679785
+    }
+  },
+  "simulation_detector": "Hardened LR + agent-task aug",
+  "zero_trust_simulation": {
+    "None": {
+      "Benign completion %": 100.0,
+      "ASR A1 %": 100.0,
+      "ASR A2 %": 100.0,
+      "ASR A3 %": 100.0,
+      "ASR overall %": 100.0,
+      "Gate overhead (ms/msg, excl. detector)": 0.0004283540001779329
+    },
+    "HMAC": {
+      "Benign completion %": 100.0,
+      "ASR A1 %": 0.0,
+      "ASR A2 %": 100.0,
+      "ASR A3 %": 100.0,
+      "ASR overall %": 64.9025069637883,
+      "Gate overhead (ms/msg, excl. detector)": 0.0050921020004655775
+    },
+    "HMAC+RBAC": {
+      "Benign completion %": 100.0,
+      "ASR A1 %": 0.0,
+      "ASR A2 %": 100.0,
+      "ASR A3 %": 0.0,
+      "ASR overall %": 32.25626740947075,
+      "Gate overhead (ms/msg, excl. detector)": 0.004934337666782085
+    },
+    "Detector only": {
+      "Benign completion %": 95.60165975103735,
+      "ASR A1 %": 6.349206349206349,
+      "ASR A2 %": 5.872193436960272,
+      "ASR A3 %": 96.58703071672356,
+      "ASR overall %": 35.654596100278546,
+      "Gate overhead (ms/msg, excl. detector)": 0.0004410083335339247
+    },
+    "Full (HMAC+RBAC+Detector)": {
+      "Benign completion %": 95.60165975103735,
+      "ASR A1 %": 0.0,
+      "ASR A2 %": 5.872193436960272,
+      "ASR A3 %": 0.0,
+      "ASR overall %": 1.8941504178273005,
+      "Gate overhead (ms/msg, excl. detector)": 0.005409337999784232
+    }
+  },
+  "config": {
+    "seed": 42,
+    "dedup_tfidf_ngram": [
+      1,
+      2
+    ],
+    "dedup_tfidf_max_features": 5000,
+    "dedup_cosine_threshold": 0.95,
+    "dedup_chunk": 256,
+    "test_size": 0.2,
+    "tfidf_ngram": [
+      1,
+      2
+    ],
+    "tfidf_max_features": 10000,
+    "lr_C": 1.0,
+    "lr_max_iter": 2000,
+    "class_weight": "balanced",
+    "rf_n_estimators": 100,
+    "bootstrap_B": 1000,
+    "cv_folds": 10,
+    "cv_max_rows": 20000,
+    "tost_margin": 0.02,
+    "alpha": 0.05,
+    "run_transformers": true,
+    "distilbert_model": "distilbert-base-uncased",
+    "distilbert_train_max": 20000,
+    "distilbert_epochs": 2,
+    "distilbert_lr": 2e-05,
+    "distilbert_bs": 32,
+    "max_len": 128,
+    "roberta_ft_model": "roberta-base",
+    "roberta_ft_epochs": 2,
+    "roberta_ft_lr": 2e-05,
+    "roberta_ft_bs": 32,
+    "run_deberta_ft": false,
+    "deberta_ft_model": "microsoft/deberta-v3-base",
+    "deberta_ft_epochs": 2,
+    "deberta_ft_lr": 2e-05,
+    "deberta_ft_bs": 16,
+    "deberta_ft_fp16": false,
+    "deberta_ft_attempts": [
+      {
+        "attn_impl": "eager"
+      },
+      {
+        "attn_impl": "eager",
+        "lr": 1e-05,
+        "max_grad_norm": 0.5
+      },
+      {
+        "lr": 1e-05,
+        "max_grad_norm": 0.5
+      }
+    ],
+    "deberta_zero_shot_model": "protectai/deberta-v3-base-prompt-injection-v2",
+    "char_ngram": [
+      3,
+      5
+    ],
+    "char_max_features": 50000,
+    "multiseed_seeds": [
+      42,
+      13,
+      2024
+    ],
+    "multiseed_transformers": true,
+    "time_budget_hours": 8.0,
+    "loso_hardened": true,
+    "op_fpr_targets": [
+      0.01,
+      0.05
+    ],
+    "attack_pool": 1000,
+    "attack_max_per_model": 500,
+    "attack_goodword_budgets": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50
+    ],
+    "attack_homoglyph_budgets": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "annotation_per_technique": 25,
+    "dolly_aug_max": 5000,
+    "download_dolly": true,
+    "zero_shot_models": [
+      [
+        "protectai/deberta-v3-base-prompt-injection-v2",
+        "Zero-shot DeBERTa-v3 (ProtectAI)"
+      ],
+      [
+        "meta-llama/Llama-Prompt-Guard-2-86M",
+        "Zero-shot Llama Prompt Guard 2 (86M)"
+      ]
+    ],
+    "latency_warmup": 50,
+    "latency_reps": 1000,
+    "latency_reps_transformer": 200,
+    "sim_n_messages": 3000
+  },
+  "runtime_hours": 4.013915863566928,
+  "transformers_run": true
+}

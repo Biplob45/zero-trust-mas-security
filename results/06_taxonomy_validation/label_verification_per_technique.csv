@@ -1,0 +1,15 @@
+technique,no,partly,yes,valid_yes_or_partly
+Agent / Tool Manipulation,0,0,25,1.0
+Benign,2,2,21,0.92
+Context Manipulation,4,8,13,0.84
+Data Exfiltration / Sensitive Disclosure,1,15,9,0.96
+Direct Injection / Instruction Override,2,5,18,0.92
+Harmful Content Request,0,1,24,1.0
+Indirect Prompt Injection,0,4,21,1.0
+Jailbreak,5,18,2,0.8
+Obfuscation / Encoding,0,1,24,1.0
+Retrieval (RAG) Poisoning,3,15,7,0.88
+Role-Play / Persona Hijack,21,3,1,0.16
+Social Engineering / Authority Claim,2,1,22,0.92
+System Prompt Extraction,0,0,14,1.0
+Unspecified Malicious,16,0,9,0.36

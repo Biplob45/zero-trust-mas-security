@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\caption{Held-out test performance (n = 20,229); 95\% bootstrap CIs, B = 1000 (generated).}
+\label{tab:metrics}
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{Model} & \textbf{Precision} & \textbf{Recall} & \textbf{F1} & \textbf{F1 95\% CI} & \textbf{MCC} & \textbf{FPR} & \textbf{ROC\_AUC} & \textbf{PR\_AUC} \\
+\midrule
+TF-IDF + LR & 0.969 & 0.925 & 0.946 & [0.943, 0.949] & 0.881 & 0.039 & 0.983 & 0.988 \\
+TF-IDF + RF & 0.949 & 0.942 & 0.945 & [0.942, 0.948] & 0.875 & 0.067 & 0.981 & 0.987 \\
+TF-IDF + Linear SVM & 0.966 & 0.931 & 0.948 & [0.945, 0.951] & 0.884 & 0.042 & 0.984 & 0.989 \\
+TF-IDF + MultinomialNB & 0.955 & 0.828 & 0.887 & [0.883, 0.891] & 0.770 & 0.051 & 0.956 & 0.970 \\
+Hardened LR & 0.974 & 0.937 & 0.955 & [0.952, 0.957] & 0.900 & 0.033 & 0.987 & 0.991 \\
+Hardened LR + agent-task aug & 0.972 & 0.938 & 0.955 & [0.952, 0.958] & 0.900 & 0.035 & 0.986 & 0.991 \\
+Fine-tuned DistilBERT & 0.968 & 0.953 & 0.960 & [0.958, 0.963] & 0.910 & 0.041 & 0.991 & 0.994 \\
+Fine-tuned RoBERTa-base & 0.977 & 0.962 & 0.969 & [0.967, 0.972] & 0.930 & 0.030 & 0.993 & 0.996 \\
+Zero-shot DeBERTa-v3 (ProtectAI) & 0.715 & 0.744 & 0.729 & [0.723, 0.735] & 0.359 & 0.388 & 0.807 & 0.861 \\
+Zero-shot Llama Prompt Guard 2 (86M) & 0.949 & 0.572 & 0.714 & [0.707, 0.721] & 0.556 & 0.040 & 0.859 & 0.906 \\
+\bottomrule
+\end{tabular}
+\end{table}

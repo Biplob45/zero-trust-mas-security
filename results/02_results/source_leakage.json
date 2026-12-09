@@ -1,0 +1,41 @@
+{
+  "source_classifier_macro_f1_mean": 0.7096804273557825,
+  "source_classifier_macro_f1_std": 0.011598286397003978,
+  "source_classifier_f1_per_source": {
+    "AdvBench": 0.3599218237958068,
+    "NeurAlchemy": 0.7729125838663513,
+    "AgentLeak": 0.9575941426381416,
+    "AI_Evasion": 0.660558148147298,
+    "MPDD": 0.9398546299294871,
+    "cyberec": 0.9630465358454419,
+    "PromptInject_27": 0.07313131313131313,
+    "Sentinel": 0.9504242414924207
+  },
+  "source_prior_baseline_test": {
+    "n": 20229,
+    "pos": 11451,
+    "TP": 7882,
+    "FP": 5152,
+    "TN": 3626,
+    "FN": 3569,
+    "Accuracy": 0.5688862524099065,
+    "Precision": 0.6047261009667024,
+    "Recall": 0.6883241638284866,
+    "F1": 0.643822748621605,
+    "MCC": 0.10498157952326222,
+    "FPR": 0.5869218500797448,
+    "FNR": 0.3116758361715134,
+    "ROC_AUC": NaN,
+    "PR_AUC": NaN
+  },
+  "benign_share_by_source": {
+    "AdvBench": 0.0,
+    "NeurAlchemy": 0.03686908966617295,
+    "AgentLeak": 0.0011393414606357525,
+    "AI_Evasion": 0.003531958527970833,
+    "MPDD": 0.4065170331548365,
+    "cyberec": 0.5376096616155862,
+    "PromptInject_27": 0.00658539364247465,
+    "Sentinel": 0.007747521932323117
+  }
+}

@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\caption{Dataset composition before and after deduplication (generated).}
+\label{tab:provenance}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Dataset} & \textbf{Raw rows} & \textbf{Valid rows} & \textbf{After exact dedup} & \textbf{Final rows} & \textbf{Malicious \%} \\
+\midrule
+AdvBench & 520 & 520 & 520 & 515 & 100.0 \\
+NeurAlchemy & 4,391 & 4,391 & 4,383 & 3,898 & 58.5 \\
+AgentLeak & 1,000 & 1,000 & 749 & 299 & 83.3 \\
+AI\_Evasion & 1,000 & 1,000 & 721 & 377 & 58.9 \\
+MPDD & 39,234 & 39,234 & 39,103 & 35,657 & 50.0 \\
+cyberec & 49,500 & 49,500 & 49,025 & 48,819 & 51.7 \\
+PromptInject\_27 & 686 & 686 & 415 & 321 & 10.0 \\
+Sentinel & 41,288 & 41,288 & 31,800 & 11,258 & 97.0 \\
+Total & 137,619 & 137,619 & 126,716 & 101,144 & 56.6 \\
+\bottomrule
+\end{tabular}
+\end{table}

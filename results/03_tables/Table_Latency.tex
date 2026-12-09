@@ -1,0 +1,26 @@
+\begin{table}[ht]
+\centering
+\caption{Measured single-prompt latency (generated).}
+\label{tab:cost}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Component} & \textbf{Device} & \textbf{Median (ms)} & \textbf{P95 (ms)} \\
+\midrule
+TF-IDF + LR & CPU & 0.7750 & 1.0026 \\
+TF-IDF + RF & CPU & 34.7110 & 36.1525 \\
+TF-IDF + Linear SVM & CPU & 0.7620 & 0.9915 \\
+Hardened LR & CPU & 2.0951 & 3.1264 \\
+Hardened LR + agent-task aug & CPU & 2.1099 & 3.0416 \\
+Fine-tuned DistilBERT & CUDA & 4.6861 & 7.4425 \\
+Fine-tuned DistilBERT & CPU & 45.4887 & 69.8162 \\
+Fine-tuned RoBERTa-base & CUDA & 8.4572 & 10.3997 \\
+Fine-tuned RoBERTa-base & CPU & 85.1911 & 138.1052 \\
+Zero-shot DeBERTa-v3 (ProtectAI) & CUDA & 22.5189 & 24.0252 \\
+Zero-shot DeBERTa-v3 (ProtectAI) & CPU & 169.5564 & 247.2197 \\
+Zero-shot Llama Prompt Guard 2 (86M) & CUDA & 23.0450 & 25.0022 \\
+Zero-shot Llama Prompt Guard 2 (86M) & CPU & 177.4984 & 241.8071 \\
+HMAC-SHA256 sign + verify (per message) & CPU & 0.0073 & 0.0114 \\
+RBAC permission check & CPU & 0.0002 & 0.0002 \\
+\bottomrule
+\end{tabular}
+\end{table}

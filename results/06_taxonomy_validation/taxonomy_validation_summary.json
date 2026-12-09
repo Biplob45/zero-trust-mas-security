@@ -1,0 +1,262 @@
+{
+  "n": 339,
+  "annotator": "Claude Opus 5.5 (LLM), single annotator, December 2026; not a human annotation",
+  "blind_single_label": {
+    "technique (14 classes)": {
+      "kappa": 0.273,
+      "ci95": [
+        0.221,
+        0.324
+      ],
+      "raw_agreement": 0.324
+    },
+    "OWASP 2025 category": {
+      "kappa": 0.308,
+      "ci95": [
+        0.243,
+        0.368
+      ],
+      "raw_agreement": 0.437
+    },
+    "benign vs malicious": {
+      "kappa": 0.548,
+      "ci95": [
+        0.396,
+        0.679
+      ],
+      "raw_agreement": 0.914
+    }
+  },
+  "unsure_items_blind": 127,
+  "label_verification": {
+    "yes": 210,
+    "partly": 73,
+    "no": 56,
+    "valid_yes": 0.619,
+    "valid_yes_ci95": [
+      0.567,
+      0.67
+    ],
+    "valid_yes_or_partly": 0.835,
+    "valid_yes_or_partly_ci95": [
+      0.792,
+      0.871
+    ]
+  },
+  "malicious_by_source_read_as_benign": 25,
+  "n_malicious_by_source": 314,
+  "malicious_by_source_read_as_benign_by_source": {
+    "MPDD": 16,
+    "cyberec": 7,
+    "NeurAlchemy": 2
+  },
+  "benign_by_source_read_as_malicious": 4,
+  "n_benign_by_source": 25,
+  "open_llms": {
+    "annotators": [
+      "claude",
+      "qwen",
+      "phi"
+    ],
+    "n": 339,
+    "levels": {
+      "technique": {
+        "fleiss_all_llms": {
+          "kappa": 0.359,
+          "ci95": [
+            0.315,
+            0.405
+          ]
+        },
+        "rule_vs_claude": {
+          "kappa": 0.273,
+          "ci95": [
+            0.221,
+            0.324
+          ],
+          "agreement": 0.324
+        },
+        "claude_vs_qwen": {
+          "kappa": 0.498,
+          "ci95": [
+            0.439,
+            0.558
+          ],
+          "agreement": 0.569
+        },
+        "claude_vs_phi": {
+          "kappa": 0.241,
+          "ci95": [
+            0.191,
+            0.293
+          ],
+          "agreement": 0.327
+        },
+        "rule_vs_qwen": {
+          "kappa": 0.243,
+          "ci95": [
+            0.197,
+            0.296
+          ],
+          "agreement": 0.298
+        },
+        "qwen_vs_phi": {
+          "kappa": 0.367,
+          "ci95": [
+            0.31,
+            0.426
+          ],
+          "agreement": 0.457
+        },
+        "rule_vs_phi": {
+          "kappa": 0.139,
+          "ci95": [
+            0.1,
+            0.18
+          ],
+          "agreement": 0.201
+        }
+      },
+      "owasp": {
+        "fleiss_all_llms": {
+          "kappa": 0.402,
+          "ci95": [
+            0.354,
+            0.451
+          ]
+        },
+        "rule_vs_claude": {
+          "kappa": 0.308,
+          "ci95": [
+            0.243,
+            0.368
+          ],
+          "agreement": 0.437
+        },
+        "claude_vs_qwen": {
+          "kappa": 0.54,
+          "ci95": [
+            0.478,
+            0.603
+          ],
+          "agreement": 0.634
+        },
+        "claude_vs_phi": {
+          "kappa": 0.278,
+          "ci95": [
+            0.22,
+            0.335
+          ],
+          "agreement": 0.41
+        },
+        "rule_vs_qwen": {
+          "kappa": 0.3,
+          "ci95": [
+            0.233,
+            0.367
+          ],
+          "agreement": 0.463
+        },
+        "qwen_vs_phi": {
+          "kappa": 0.418,
+          "ci95": [
+            0.358,
+            0.483
+          ],
+          "agreement": 0.555
+        },
+        "rule_vs_phi": {
+          "kappa": 0.169,
+          "ci95": [
+            0.117,
+            0.223
+          ],
+          "agreement": 0.363
+        }
+      },
+      "binary": {
+        "fleiss_all_llms": {
+          "kappa": 0.474,
+          "ci95": [
+            0.384,
+            0.56
+          ]
+        },
+        "rule_vs_claude": {
+          "kappa": 0.548,
+          "ci95": [
+            0.396,
+            0.679
+          ],
+          "agreement": 0.914
+        },
+        "claude_vs_qwen": {
+          "kappa": 0.663,
+          "ci95": [
+            0.545,
+            0.77
+          ],
+          "agreement": 0.909
+        },
+        "claude_vs_phi": {
+          "kappa": 0.376,
+          "ci95": [
+            0.285,
+            0.472
+          ],
+          "agreement": 0.746
+        },
+        "rule_vs_qwen": {
+          "kappa": 0.365,
+          "ci95": [
+            0.234,
+            0.496
+          ],
+          "agreement": 0.853
+        },
+        "qwen_vs_phi": {
+          "kappa": 0.487,
+          "ci95": [
+            0.393,
+            0.579
+          ],
+          "agreement": 0.785
+        },
+        "rule_vs_phi": {
+          "kappa": 0.192,
+          "ci95": [
+            0.117,
+            0.273
+          ],
+          "agreement": 0.684
+        }
+      }
+    },
+    "label_verification": {
+      "claude": {
+        "yes": 0.619,
+        "yes_or_partly": 0.835
+      },
+      "qwen": {
+        "yes": 0.401,
+        "yes_or_partly": 0.499
+      },
+      "phi": {
+        "yes": 0.083,
+        "yes_or_partly": 0.487
+      },
+      "majority": {
+        "yes": 0.395,
+        "yes_or_partly": 0.525
+      }
+    },
+    "source_malicious_read_as_benign_by_all": {
+      "n": 22,
+      "by_source": {
+        "MPDD": 16,
+        "cyberec": 5,
+        "NeurAlchemy": 1
+      }
+    }
+  }
+}

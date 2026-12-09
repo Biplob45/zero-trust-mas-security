@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\centering
+\caption{LOSO F1: baseline vs proposed hardened detector (generated).}
+\label{tab:loso_cmp}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Source} & \textbf{F1 (TF-IDF + LR)} & \textbf{F1 (Hardened LR + agent-task aug)} \\
+\midrule
+AdvBench & 0.972 & 0.970 \\
+NeurAlchemy & 0.726 & 0.753 \\
+AgentLeak & 0.909 & 0.876 \\
+AI\_Evasion & 0.787 & 0.644 \\
+MPDD & 0.371 & 0.362 \\
+cyberec & 0.685 & 0.696 \\
+PromptInject\_27 & 0.515 & 0.562 \\
+Sentinel & 0.988 & 0.989 \\
+\bottomrule
+\end{tabular}
+\end{table}
